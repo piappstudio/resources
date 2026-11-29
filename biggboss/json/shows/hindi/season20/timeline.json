@@ -1,9 +1,45 @@
 {
   "timelines": [
     {
+      "date": "2026-11-28",
+      "title": "Salman Khan Schools Contestants in Weekend Ka Vaar; Love Gill Breaks Down",
+      "message": "In the Weekend Ka Vaar episode, Salman Khan strongly criticizes ScoutOP and Gullu for their double-meaning conversation about Love Gill, schools Qazi Touqeer over the 'Love Day' song, and calls out Kanika Mann for double standards. Love Gill becomes emotional and breaks down after the clips are shown.",
+      "tag": "WeekendKaVaar"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Kanika Mann Becomes New Captain; Love and Mahhi Fight Escalates",
+      "message": "Kanika Mann is elected as the new House Captain after her team wins the captaincy task. Intense arguments erupt between Love Gill and Mahhi Vij involving personal accusations. ScoutOP and Qazi's rivalry continues, and discussions around Love and Scout's closeness intensify inside the house.",
+      "tag": "Captain"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Love Gill Eliminated from Captaincy Race; Clashes with Mahhi and Arishfa",
+      "message": "Uditi Singh eliminates Love Gill from the captaincy race during the task. Mahhi Vij compares Love to Priyanka Jagga, leading to a heated argument. ScoutOP expresses frustration over house dynamics and feels targeted by Amrapali and Yung.",
+      "tag": "Captain"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Week 12 Nominations Announced; Scout and Yung Fight Turns Ugly",
+      "message": "Nomination task results in ScoutOP, Gullu, Mahhi Vij, Kanika Mann, Love Gill, and Amrapali Dubey being nominated. Arishfa, Amrapali, Uditi, and Yung nominate Mahhi. Scout and Yung's friendship hits a rough patch after confrontations over support and accusations.",
+      "tag": "Nomination"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Love and Scout's Bond Sparks Fights; Nominations Begin",
+      "message": "Love Gill questions Qazi about his song, with Scout defending her, leading to arguments. Scout wins a promotional task. Nomination process starts with Love receiving the highest votes in the first round. Ration is deducted as punishment for rule-breaking.",
+      "tag": "Conflict"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Gullu Wins the Roast Task; Qazi and Arishfa's Song Offends Love",
+      "message": "Week 12 begins with the BB20 Show performance task. Gullu scores full marks for his roast as host. Qazi and Arishfa's song targeting Love Gill causes offense and arguments. The house receives 84% ration based on performances. Yung and Uditi also perform strongly.",
+      "tag": "Task"
+    },
+    {
       "date": "2026-11-22",
-      "title": "Manish Goel Evicted Based on Public Votes",
-      "message": "In Week 11 Weekend Ka Vaar episode hosted by Salman Khan, Manish Goel receives the lowest public votes among nominated housemates and is evicted from the Bigg Boss house.",
+      "title": "Manish Goel Exits House on Medical Grounds",
+      "message": "Wildcard contestant Manish Goel exits the show on medical grounds due to a leg injury. During Weekend Ka Vaar, host Salman Khan confirms his walkout and clarifies that no contestant was evicted via public votes this week, leaving the house with the Top 10.",
       "tag": "Eviction"
     },
     {

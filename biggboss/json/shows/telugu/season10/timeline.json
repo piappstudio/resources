@@ -1,9 +1,39 @@
 {
   "timelines": [
     {
-      "date": "2026-11-22",
-      "title": "Neethu Master Evicted Based on Public Votes",
-      "message": "In Week 11 weekend episode hosted by Nagarjuna, Neethu Master receives the lowest public votes among nominated contestants and is evicted from the Bigg Boss Telugu house.",
+      "date": "2026-11-28",
+      "title": "Weekend Episode Features Double Elimination Buzz and Nagarjuna's Class",
+      "message": "Nagarjuna hosts the weekend episode, giving classes to top contestants including Thrigun, Mukesh, and Aman. Reports indicate a double elimination with Temper Vamsi exiting the house. Debjani cooks for Bigg Boss, and discussions around character and gameplay intensify as the season nears the finale.",
+      "tag": "Host"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Debjani Becomes the Last Captain of the Season",
+      "message": "In a dramatic and chaotic final captaincy task involving sanchalaks and controversial rules, Debjani emerges victorious to become the last captain of Bigg Boss Telugu 10. Mukesh and Thrigun sabotage each other, while supporters and rule changes create major twists. RK joins the celebrations despite the controversial outcome.",
+      "tag": "Captain"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Buddy Up Theme Continues; Aman and Debjani Advance in Captaincy Race",
+      "message": "Former contestants including Shobha Shetty, Tasty Teja, and others return for Buddy Up tasks. Shobha Shetty helps Aman win, advancing him and Debjani as final captaincy contenders. Naresh loses out, and arguments arise over unfair sanchalak decisions by Varshini.",
+      "tag": "Task"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Buddy Up Theme Begins with Former Contestants Entering the House",
+      "message": "The Buddy Up theme starts as multiple former contestants and winners (including Sunny, Siri, Nikhil, Prithvi, and others) enter as guests. They participate in tasks that decide captaincy contenders. Naresh becomes emotional, and pairings create new dynamics and entertainment in the house.",
+      "tag": "Entry"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Seven Contestants Nominated for Week 12",
+      "message": "Nomination episode sees seven housemates enter the danger zone: Vamsi (already nominated by Nagarjuna), Mukesh, Thrigun, Varshini, Ram Prasad, Debjani, and RK. Sudhir escapes nominations again, while Shiva, Naresh, and captain Aman remain safe. Alliances show cracks and confrontations rise.",
+      "tag": "Nomination"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Neethu Master Evicted; Rashmika Mandanna Makes Special Entry",
+      "message": "In the weekend episode hosted by Nagarjuna, wildcard Neethu Master is eliminated in a surprising twist. Actress Rashmika Mandanna enters the house for promotions of her film Mysaa, interacts with contestants, and participates in fun games identifying movie songs and dialogues.",
       "tag": "Eviction"
     },
     {
