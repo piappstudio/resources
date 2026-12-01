@@ -106,7 +106,16 @@ INSERT INTO `notes` (
 
 ---
 
-## 3. SQL Formatting Rules
+## 3. Multi-Round Elimination Tasks (e.g. TTF / Killer Coin / Car Tasks)
+
+When generating SQL queries for multi-round tasks where contestants are eliminated round-by-round:
+1. **Participant Progression**: In each subsequent round, exclude the evicted contestant(s) (losers) of previous rounds from the `participants` string. Only active/surviving contestants participate in the current round.
+2. **Winners**: For each round, `winner` should contain the comma-separated IDs of all surviving participants *except* the contestant evicted in that specific round.
+3. **Sub-Task Naming**: Format sub-tasks sequentially (e.g., `'Killer Coin (Round 1)'`, `'Killer Coin (Round 2)'`, etc.).
+
+---
+
+## 4. SQL Formatting Rules
 
 1. **String Literals**: Always wrap string values in single quotes `'...'` (e.g. `'2026-11-18'`). Never wrap string values in backticks `` ` ``.
 2. **Escaping Single Quotes**: Any single quote inside a text string (e.g., `Mukesh's`, `Shathiga's`, `Task 'Bus Rescue'`) **must** be escaped by doubling it (`''`):
