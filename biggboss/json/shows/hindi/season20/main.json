@@ -248,8 +248,26 @@
               "comments": "Accused her of repeatedly targeting her for not taking a stand."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [],
+          "nomination_detail": []
+        },
+        {
+          "week": 13,
+          "categories": [
+            "Captain-2",
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
-      ]
+      ],
+      "isCaptain": true
     },
     {
       "id": "2",
@@ -633,6 +651,42 @@
               "comments": "Described her as the biggest hypocrite in the house."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [],
+          "nominates": [
+            7,
+            1,
+            12,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 7,
+              "comments": "Irritating & overacting"
+            },
+            {
+              "nominate_part_id": 1,
+              "comments": "Biggest hypocrite in this house"
+            },
+            {
+              "nominate_part_id": 12,
+              "comments": "Nominated him"
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "Less favorable"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -922,6 +976,39 @@
               "comments": "Said she should have stopped Gullu from making remarks against Yung."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            1,
+            12,
+            16
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 1,
+              "comments": "Setting fake narratives may times"
+            },
+            {
+              "nominate_part_id": 12,
+              "comments": "Nominated him"
+            },
+            {
+              "nominate_part_id": 16,
+              "comments": "Getting into more personal"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -992,8 +1079,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-11-29",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -1136,12 +1223,6 @@
           "nomination_detail": []
         },
         {
-          "week": 9,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
           "week": 10,
           "categories": [
             "NOM"
@@ -1205,6 +1286,15 @@
               "comments": "Questioned her habit of speaking on behalf of others."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2",
+            "EVI"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -1427,6 +1517,47 @@
               "comments": "Called out her double standards for taking selective stands and speaking behind her friends’ backs"
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [],
+          "nominates": [
+            7,
+            1,
+            12,
+            16,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 7,
+              "comments": "Overacting and drama"
+            },
+            {
+              "nominate_part_id": 1,
+              "comments": "Not having separate stand"
+            },
+            {
+              "nominate_part_id": 12,
+              "comments": "No Seriousness"
+            },
+            {
+              "nominate_part_id": 16,
+              "comments": "Comparatively less to Amarpalli"
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "Less favorable"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -1770,6 +1901,22 @@
               "comments": "Called her stubborn."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [],
+          "nomination_detail": []
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2010,6 +2157,47 @@
               "comments": "Held her responsible for supporting the group that ruined her captaincy"
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [],
+          "nominates": [
+            7,
+            1,
+            12,
+            16,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 7,
+              "comments": "Overacting"
+            },
+            {
+              "nominate_part_id": 1,
+              "comments": "Overacting & drama"
+            },
+            {
+              "nominate_part_id": 12,
+              "comments": "Very slow game"
+            },
+            {
+              "nominate_part_id": 16,
+              "comments": "Unknown reason"
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "Less favorable"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2217,6 +2405,22 @@
               "comments": "Called out her double standards when it comes to personal comments during fights."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [],
+          "nomination_detail": []
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2353,7 +2557,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": false,
+      "isNominated": true,
       "history": [
         {
           "week": 1,
@@ -2551,9 +2755,36 @@
               "comments": "Questioned her self-respect / accused her of playing safe with double standards."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "Captain"
+          ],
+          "nominates": [
+            16,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 16,
+              "comments": "For doing hand symbols, backstabbing"
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "Less favorable"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
-      ],
-      "isCaptain": true
+      ]
     },
     {
       "id": "15",
@@ -2880,6 +3111,39 @@
               "comments": "Accused her of being insecure, jealous, and calling people names."
             }
           ]
+        },
+        {
+          "week": 12,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            7,
+            1,
+            12
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 7,
+              "comments": "Overacting & Drama"
+            },
+            {
+              "nominate_part_id": 1,
+              "comments": "Negative energy,  very fake"
+            },
+            {
+              "nominate_part_id": 12,
+              "comments": "Nominated him"
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
