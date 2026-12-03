@@ -1,9 +1,39 @@
 {
   "timelines": [
     {
+      "date": "2026-12-02",
+      "title": "Ticket to Finale Tasks 1-5 Consolidated Points Table Standings",
+      "message": "Bigg Boss consolidates the points table across Tasks 1-5: 1st Place: Jason (34 pts), 2nd Place: Prithvi (31 pts), 3rd Place: Dhanya (27 pts, including +8 Build-Up Advantage), 4th Place: LakshmiPriya (26 pts), 5th Place: Adavadi Ansar (25 pts), 6th Place: TTF Vasan (24 pts), 7th Place: Vinoth Babu (14 pts), and 8th Place: Muniyammal (8 pts). Note: Auto task points not included.",
+      "tag": "Task"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ticket to Finale Task 5: Hand Free Task Results",
+      "message": "In TTF Task 5 ('Hand Free'), Prithvi secures 1st place with 8 points, followed by Adavadi Ansar (7 pts), LakshmiPriya (6 pts), Jason (5 pts), Vinoth Babu (4 pts), TTF Vasan (3 pts), Muniyammal (2 pts), and Dhanya (1 pt).",
+      "tag": "Task"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ticket to Finale Task 4: Memory Power Task Results",
+      "message": "In TTF Task 4 ('Memory Power'), LakshmiPriya tops the challenge with 8 points, followed by Prithvi (7 pts), Dhanya (7 pts), Jason (5 pts), Vinoth Babu (4 pts), Adavadi Ansar (3 pts), TTF Vasan (3 pts), and Muniyammal (3 pts).",
+      "tag": "Task"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Ticket to Finale Task 3: Tower Power Task Results",
+      "message": "In TTF Task 3 ('Tower Power'), Jason takes 1st rank with 8 points, followed by TTF Vasan (7 pts), LakshmiPriya (6 pts), Prithvi (5 pts), Adavadi Ansar (4 pts), Dhanya (3 pts), Muniyammal (2 pts), and Vinoth Babu (1 pt).",
+      "tag": "Task"
+    },
+    {
       "date": "2026-12-01",
-      "title": "Ticket to Finale: TTF Task 2 - Killer Coin (Rounds 1-9)",
-      "message": "In TTF Task 2 'Killer Coin' spanning 9 rounds with progressive elimination where losers of previous rounds were excluded, Jason Kaushi emerged as the task winner with 8 points, followed by Prithvi (7), TTF Vasan (6), Vinoth (5), Ansar (4), Lakshmipriya (3), Dhanya (2 + 8 bonus), and Muniyammal (1).",
+      "title": "Ticket to Finale Task 2: Dizzy Dog Task Results",
+      "message": "In TTF Task 2 ('Dizzy Dog'), Jason wins 1st place with 8 points, followed by Adavadi Ansar (7 pts), Dhanya (6 pts), TTF Vasan (5 pts), Prithvi (4 pts), LakshmiPriya (3 pts), while Vinoth Babu and Muniyammal score 0 points.",
+      "tag": "Task"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Ticket to Finale Task 1: Killer Coin Elimination Challenge",
+      "message": "In TTF Task 1 ('Killer Coin'), housemates compete across 7 knockout rounds. Jason survives as the sole winner (8 pts). Knockout order & points: Round 1 - Muniyammal (1 pt), Round 2 - Dhanya (2 pts + 8 Build-up bonus = 10 pts), Round 3 - LakshmiPriya (3 pts), Round 4 - Adavadi Ansar (4 pts), Round 5 - Vinoth Babu (5 pts), Round 6 - TTF Vasan (6 pts), Round 7 - Prithvi (7 pts).",
       "tag": "Task"
     },
     {
