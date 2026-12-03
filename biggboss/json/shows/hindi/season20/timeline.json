@@ -1,6 +1,30 @@
 {
   "timelines": [
     {
+      "date": "2026-12-03",
+      "title": "Family Week Continues; More Parental Visits Expected",
+      "message": "Family Week is ongoing with more expected parental entries (including Kanika’s father and Gullu’s grandfather as per precap). Housemates continue processing advice on alliances, loyalty and individual games. All eight non-captain contestants remain nominated with audience voting deciding the next eviction this weekend. Semi-finale week is set to begin next.",
+      "tag": "Family"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Scout Meets Mother Sasmita; Family Members Expose Alliances",
+      "message": "Scout agrees to 50% ration deduction to meet his mother Sasmita and brother Rohit. Emotional reunion follows. Rohit warns Scout about Yung’s loyalty and advises focusing on a solo game, praising Gullu and Kanika. Arishfa’s mother and Uditi’s mother also visit. Aanchal and Touseef leave after emotional goodbyes. Tensions arise between Qazi, Uditi and Mahhi over compliments.",
+      "tag": "Family"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Family Week Begins; Amrapali & Qazi Sacrifice Captaincy for Siblings",
+      "message": "Yung DSA launches a new song inside the house. Amrapali sacrifices her captaincy chance to meet her sister Aanchal, who brings pani puri and gifts. Qazi also sacrifices captaincy to meet his brother Touseef. Emotional family reunions start; Yung’s mother visits and shares warmth with the house, including feeding Scout and Yung.",
+      "tag": "Family"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Love Gill Evicted; Scout Breaks Down; All Except Kanika Nominated",
+      "message": "Love Gill is officially evicted after the Weekend Ka Vaar. ScoutOP breaks down emotionally, blaming himself for her exit. Bigg Boss announces a special nomination twist via show of hands — everyone except captain Kanika Mann is nominated (Amrapali, Arishfa, Gullu, Mahhi, Qazi, ScoutOP, Uditi, Yung). Family Week begins with early emotional moments.",
+      "tag": "Eviction"
+    },
+    {
       "date": "2026-11-28",
       "title": "Salman Khan Schools Contestants in Weekend Ka Vaar; Love Gill Breaks Down",
       "message": "In the Weekend Ka Vaar episode, Salman Khan strongly criticizes ScoutOP and Gullu for their double-meaning conversation about Love Gill, schools Qazi Touqeer over the 'Love Day' song, and calls out Kanika Mann for double standards. Love Gill becomes emotional and breaks down after the clips are shown.",
@@ -745,6 +769,10 @@
     {
       "tag": "Lifeline Loss",
       "color": "#00BCD4"
+    },
+    {
+      "tag": "Family",
+      "color": "#8BC34A"
     }
   ]
 }
