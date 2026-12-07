@@ -1,6 +1,36 @@
 {
   "timelines": [
     {
+      "date": "2026-12-04",
+      "title": "Rama Krishna (RK) Wins Ticket to Finale in 'Rise of the Warrior'",
+      "message": "The week-long Ticket to Finale battle reaches its climax in 'Rise of the Warrior'. Rama Krishna (RK) defeats Shiva in the final TTF challenge to secure the Ticket to Finale, guaranteeing his place as the first finalist of Bigg Boss Telugu Season 10. Earlier in 'Out of the Box', Mukesh surrendered 25 points to RK.",
+      "tag": "TTF"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Target Ten Challenge & Mukesh Disqualified by Sanchalak",
+      "message": "In the 'Target Ten' TTF challenge, Mukesh is disqualified following a physical altercation decision by Sanchalak Thrigun. RK wins Round 2 and takes the lead in overall standings with 220 points, closely followed by Shiva (210 pts) and Aman (205 pts).",
+      "tag": "TTF"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "TTF Point Transfer Twist: Sudheer Transfers 50 Points to Shiva",
+      "message": "In the 'Fight or Flight' and 'Nilisthe Gelustharu' TTF tasks, Mukesh tops with 100 points. In a major twist, after Sudheer loses the face-off against Debjani, he is required to transfer half (50) of his accumulated points to Shiva, boosting Shiva's total from 110 to 160 points.",
+      "tag": "TTF"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Mystery Coins & Black Coin Shift TTF Standings",
+      "message": "Tensions mount in the TTF Mystery Coin challenge. Shiva uses the Black Coin to strip half of Ram Prasad's points. In Mystery Coins, color power cards trigger chaotic coin swaps: Shiva transfers Sudheer's coins to Thrigun, while Debjani takes half of Thrigun's coins. Sudheer later recovers points in 'Memory Box'.",
+      "tag": "TTF"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Ticket to Finale Race Begins with Mystery Coin Task",
+      "message": "Bigg Boss launches the Ticket to Finale (TTF) race in Week 13. In the opening 'Mystery Coin' challenge, Debjani takes an early lead with 133 points, followed by Shiva (90 pts), Mukesh (82 pts), Thrigun (71 pts), and Rama Krishna (65 pts).",
+      "tag": "TTF"
+    },
+    {
       "date": "2026-11-28",
       "title": "Weekend Episode Features Double Elimination Buzz and Nagarjuna's Class",
       "message": "Nagarjuna hosts the weekend episode, giving classes to top contestants including Thrigun, Mukesh, and Aman. Reports indicate a double elimination with Temper Vamsi exiting the house. Debjani cooks for Bigg Boss, and discussions around character and gameplay intensify as the season nears the finale.",
@@ -565,6 +595,10 @@
     {
       "tag": "Emotional",
       "color": "#AB47BC"
+    },
+    {
+      "tag": "TTF",
+      "color": "#D97706"
     }
   ]
 }
