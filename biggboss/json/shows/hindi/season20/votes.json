@@ -539,6 +539,47 @@
               "percentage": 2.0
             }
           ]
+        },
+        {
+          "week": 14,
+          "totalVotes": 143710,
+          "players": [
+            {
+              "id": 3,
+              "vote": 46407,
+              "percentage": 32.0
+            },
+            {
+              "id": 8,
+              "vote": 28283,
+              "percentage": 20.0
+            },
+            {
+              "id": 12,
+              "vote": 26902,
+              "percentage": 19.0
+            },
+            {
+              "id": 10,
+              "vote": 22484,
+              "percentage": 16.0
+            },
+            {
+              "id": 11,
+              "vote": 8322,
+              "percentage": 6.0
+            },
+            {
+              "id": 5,
+              "vote": 7284,
+              "percentage": 5.0
+            },
+            {
+              "id": 1,
+              "vote": 4028,
+              "percentage": 3.0
+            }
+          ]
         }
       ]
     }
