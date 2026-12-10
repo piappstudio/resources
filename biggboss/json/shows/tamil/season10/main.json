@@ -272,7 +272,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-7"
+            "TTFAUTO-17",
+            "TTFTASK-45"
           ],
           "nominates": [
             19,
@@ -288,6 +289,14 @@
               "comments": "Less intent in Week 12"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -813,7 +822,8 @@
           "categories": [
             "NOM",
             "Captain",
-            "TTFTASK-19"
+            "TTFAUTO-17",
+            "TTFTASK-41"
           ],
           "nominates": [
             6,
@@ -829,6 +839,15 @@
               "comments": "He is not openly criticizing others in any task"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "Captain",
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ],
       "isCaptain": true
@@ -915,11 +934,11 @@
       "id": "5",
       "name": "Jason Kaushi",
       "dial_number": "7669908407",
-      "title": null,
+      "title": "TTF Winner",
       "start_date": "2026-09-06",
       "full_image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/5_pp.png",
       "image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/5.png",
-      "order": null,
+      "order": "1",
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
@@ -1159,7 +1178,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-24"
+            "TTFAUTO-17",
+            "TTFTASK-53"
           ],
           "nominates": [
             1,
@@ -1175,6 +1195,14 @@
               "comments": "Just having intention of creating choas games"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -1430,7 +1458,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-9"
+            "TTFAUTO-17",
+            "TTFTASK-20"
           ],
           "nominates": [
             22,
@@ -1446,6 +1475,14 @@
               "comments": "Not able to create proper conflicts and not have enough gaming clarity as like as TTF Vasan"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2486,7 +2523,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-13"
+            "TTFAUTO-24",
+            "TTFTASK-32"
           ],
           "nominates": [
             19,
@@ -2502,6 +2540,14 @@
               "comments": "For not able to do kitchen works properly last week"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2858,7 +2904,7 @@
       "start_date": "2026-09-06",
       "full_image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/16_pp.png",
       "image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/16.png",
-      "order": null,
+      "order": "2",
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": "2026-09-30",
@@ -3193,7 +3239,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-18"
+            "TTFAUTO-12",
+            "TTFTASK-45"
           ],
           "nominates": [
             3,
@@ -3209,6 +3256,14 @@
               "comments": "For playing triggering game"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -3458,8 +3513,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-06",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -3691,7 +3746,9 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-19"
+            "TTFAUTO-24",
+            "TTFTASK-45",
+            "EVI"
           ],
           "nominates": [
             3,
@@ -4020,7 +4077,8 @@
           "week": 13,
           "categories": [
             "NOM",
-            "TTFTASK-19"
+            "TTFAUTO-24",
+            "TTFTASK-46"
           ],
           "nominates": [
             6,
@@ -4036,6 +4094,14 @@
               "comments": "For creating useless conflicts"
             }
           ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -4478,6 +4544,19 @@
       "is_week": true,
       "graph": true,
       "graphOrder": 1,
+      "created_at": "2025-02-19T09:41:53.000000Z",
+      "updated_at": "2025-02-19T09:41:53.000000Z"
+    },
+    {
+      "id": 69,
+      "show_id": 6,
+      "name": "TTF Auto Task",
+      "key": "TTFAUTO",
+      "color": "FF9d8022",
+      "text": "FFFFFFFF",
+      "is_week": true,
+      "graph": true,
+      "graphOrder": 2,
       "created_at": "2025-02-19T09:41:53.000000Z",
       "updated_at": "2025-02-19T09:41:53.000000Z"
     }

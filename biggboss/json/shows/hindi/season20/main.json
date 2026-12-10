@@ -2556,8 +2556,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-06",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -2779,7 +2779,8 @@
         {
           "week": 13,
           "categories": [
-            "NOM"
+            "NOM",
+            "EVI"
           ],
           "nominates": [],
           "nomination_detail": []
@@ -2883,8 +2884,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-05",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -3140,7 +3141,8 @@
         {
           "week": 13,
           "categories": [
-            "NOM"
+            "NOM",
+            "EVI"
           ],
           "nominates": [],
           "nomination_detail": []

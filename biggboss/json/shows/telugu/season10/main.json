@@ -25,7 +25,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": false,
+      "isNominated": true,
       "history": [
         {
           "week": 1,
@@ -177,7 +177,29 @@
         },
         {
           "week": 13,
-          "categories": [],
+          "categories": [
+            "Captain"
+          ],
+          "nominates": [
+            5,
+            16
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 5,
+              "comments": "You show a lack of self-control, and it comes right through in your body language."
+            },
+            {
+              "nominate_part_id": 16,
+              "comments": "Your aggression has shifted into provoking others."
+            }
+          ]
+        },
+        {
+          "week": 14,
+          "categories": [
+            "NOM"
+          ],
           "nominates": [],
           "nomination_detail": []
         }
@@ -392,6 +414,26 @@
         {
           "week": 13,
           "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            19,
+            16
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 19,
+              "comments": "I helped him a lot in the game, but he went against me. that's a total backstab."
+            },
+            {
+              "nominate_part_id": 16,
+              "comments": "0% improvement in your gameplay and behavior."
+            }
+          ]
+        },
+        {
+          "week": 14,
+          "categories": [
             "NOM"
           ],
           "nominates": [],
@@ -523,8 +565,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-05",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -688,18 +730,25 @@
           "nomination_detail": []
         },
         {
-          "week": 12,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
           "week": 13,
           "categories": [
-            "NOM"
+            "NOM-2",
+            "EVI"
           ],
-          "nominates": [],
-          "nomination_detail": []
+          "nominates": [
+            5,
+            23
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 5,
+              "comments": "Needs to control his words. Unfair Sanchalak."
+            },
+            {
+              "nominate_part_id": 23,
+              "comments": "Unfair gameplay during the contender task."
+            }
+          ]
         }
       ]
     },
@@ -884,6 +933,26 @@
         },
         {
           "week": 13,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            19,
+            23
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 19,
+              "comments": "Real respect comes from your actions and genuine personality, not from saying 'sir' or 'ma'am."
+            },
+            {
+              "nominate_part_id": 23,
+              "comments": "Didn't grasp the contender task despite being told multiple times."
+            }
+          ]
+        },
+        {
+          "week": 14,
           "categories": [
             "NOM"
           ],
@@ -1112,6 +1181,26 @@
         },
         {
           "week": 13,
+          "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            23,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 23,
+              "comments": "People are supporting you, but you aren't giving that same energy back to them in game."
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "you are playing well but need to talk with respect."
+            }
+          ]
+        },
+        {
+          "week": 14,
           "categories": [
             "NOM"
           ],
@@ -1622,6 +1711,26 @@
         },
         {
           "week": 13,
+          "categories": [
+            "NOM"
+          ],
+          "nominates": [
+            23,
+            5
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 23,
+              "comments": "Emotionally, you claimed no one was supporting you, yet people supported you many times in different places. Needs to control aggression during heated moments."
+            },
+            {
+              "nominate_part_id": 5,
+              "comments": "Needs to control aggression."
+            }
+          ]
+        },
+        {
+          "week": 14,
           "categories": [
             "NOM"
           ],
@@ -2199,6 +2308,26 @@
         {
           "week": 13,
           "categories": [
+            "NOM-2"
+          ],
+          "nominates": [
+            4,
+            2
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 4,
+              "comments": "Untrustworthy and flips words; lacks an individual game and leans on others and Thrigun for support."
+            },
+            {
+              "nominate_part_id": 2,
+              "comments": "It's not about how many films you've done; showing your true self is enough to earn people's love. Bad influence on Vamsi."
+            }
+          ]
+        },
+        {
+          "week": 14,
+          "categories": [
             "NOM"
           ],
           "nominates": [],
@@ -2277,45 +2406,9 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-06",
+      "isNominated": false,
       "history": [
-        {
-          "week": 1,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
-          "week": 2,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
-          "week": 3,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
-          "week": 4,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
-          "week": 5,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
-          "week": 6,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
         {
           "week": 7,
           "categories": [
@@ -2393,18 +2486,25 @@
           "nomination_detail": []
         },
         {
-          "week": 12,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
           "week": 13,
           "categories": [
-            "NOM"
+            "NOM-2",
+            "EVI-2"
           ],
-          "nominates": [],
-          "nomination_detail": []
+          "nominates": [
+            5,
+            4
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 5,
+              "comments": "You have no idea what real respect means. You only respect a few in the house, not everyone else. Depending other."
+            },
+            {
+              "nominate_part_id": 4,
+              "comments": "Not playing an individual game and giving up too easily for his group."
+            }
+          ]
         }
       ]
     },
@@ -2597,7 +2697,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -2710,8 +2810,26 @@
         {
           "week": 13,
           "categories": [
-            "NOM"
+            "NOM-2"
           ],
+          "nominates": [
+            2,
+            7
+          ],
+          "nomination_detail": [
+            {
+              "nominate_part_id": 2,
+              "comments": "Talks unnecessarily about others and simply says sorry. Vamsi notimation."
+            },
+            {
+              "nominate_part_id": 7,
+              "comments": "Nominated Varshini for 2 weeks because of her negative cue card was unfair."
+            }
+          ]
+        },
+        {
+          "week": 14,
+          "categories": [],
           "nominates": [],
           "nomination_detail": []
         }
@@ -2796,6 +2914,19 @@
       "graphOrder": null,
       "created_at": "2026-09-06T21:10:25.000000Z",
       "updated_at": "2026-09-06T09:41:04.000000Z"
+    },
+    {
+      "id": 68,
+      "show_id": 7,
+      "name": "Ticket To Final",
+      "key": "TTFTASK",
+      "color": "FF9d8022",
+      "text": "FFFFFFFF",
+      "is_week": true,
+      "graph": true,
+      "graphOrder": 1,
+      "created_at": "2025-02-19T09:41:53.000000Z",
+      "updated_at": "2025-02-19T09:41:53.000000Z"
     }
   ]
 }
