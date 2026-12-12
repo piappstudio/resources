@@ -577,14 +577,14 @@
       "id": "3",
       "name": "Prithivi",
       "dial_number": "7669908414",
-      "title": null,
+      "title": "Money Box: Rs. 11.5L",
       "start_date": "2026-09-06",
       "full_image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/3_pp.png",
       "image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/tamil/season10/participants/3.png",
-      "order": null,
+      "order": "2",
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
+      "eliminated_date": "2026-12-10",
       "isNominated": true,
       "history": [
         {
