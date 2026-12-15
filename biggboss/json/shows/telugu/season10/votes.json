@@ -745,6 +745,37 @@
               "percentage": 3.9
             }
           ]
+        },
+        {
+          "week": 15,
+          "totalVotes": 859,
+          "players": [
+            {
+              "id": 16,
+              "vote": 471,
+              "percentage": 54.83
+            },
+            {
+              "id": 2,
+              "vote": 241,
+              "percentage": 28.06
+            },
+            {
+              "id": 1,
+              "vote": 54,
+              "percentage": 6.29
+            },
+            {
+              "id": 11,
+              "vote": 53,
+              "percentage": 6.17
+            },
+            {
+              "id": 23,
+              "vote": 40,
+              "percentage": 4.65
+            }
+          ]
         }
       ]
     }
