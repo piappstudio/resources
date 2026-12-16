@@ -24,8 +24,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-12",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -265,9 +265,16 @@
           ],
           "nominates": [],
           "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [
+            "EVI"
+          ],
+          "nominates": [],
+          "nomination_detail": []
         }
-      ],
-      "isCaptain": true
+      ]
     },
     {
       "id": "2",
@@ -444,7 +451,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -687,6 +694,12 @@
           ],
           "nominates": [],
           "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -775,7 +788,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -1007,6 +1020,12 @@
           "categories": [
             "NOM"
           ],
+          "nominates": [],
+          "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
           "nominates": [],
           "nomination_detail": []
         }
@@ -1310,7 +1329,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -1558,6 +1577,12 @@
           ],
           "nominates": [],
           "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -1713,7 +1738,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -1917,6 +1942,12 @@
           ],
           "nominates": [],
           "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -1932,7 +1963,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -2198,6 +2229,12 @@
           ],
           "nominates": [],
           "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
+          "nominates": [],
+          "nomination_detail": []
         }
       ]
     },
@@ -2213,7 +2250,7 @@
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
-      "isNominated": true,
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -2419,6 +2456,12 @@
           "categories": [
             "NOM"
           ],
+          "nominates": [],
+          "nomination_detail": []
+        },
+        {
+          "week": 14,
+          "categories": [],
           "nominates": [],
           "nomination_detail": []
         }

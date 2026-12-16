@@ -756,15 +756,15 @@
       "id": "5",
       "name": "Aman",
       "dial_number": "7288878565",
-      "title": null,
+      "title": "Money Box: Rs. 10L",
       "start_date": "2026-09-06",
       "full_image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/telugu/season10/participants/5_pp.png",
       "image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/telugu/season10/participants/5.png",
-      "order": null,
+      "order": "2",
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-09",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -798,12 +798,6 @@
               "comments": "She approached me and then she said you confused anna."
             }
           ]
-        },
-        {
-          "week": 3,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
         },
         {
           "week": 4,
@@ -926,12 +920,6 @@
           ]
         },
         {
-          "week": 12,
-          "categories": [],
-          "nominates": [],
-          "nomination_detail": []
-        },
-        {
           "week": 13,
           "categories": [
             "NOM-2"
@@ -954,7 +942,8 @@
         {
           "week": 14,
           "categories": [
-            "NOM"
+            "NOM",
+            "EVI"
           ],
           "nominates": [],
           "nomination_detail": []
@@ -1005,8 +994,8 @@
       "order": null,
       "re_entry_date": null,
       "re_evicted_date": null,
-      "eliminated_date": null,
-      "isNominated": true,
+      "eliminated_date": "2026-12-13",
+      "isNominated": false,
       "history": [
         {
           "week": 1,
@@ -1202,7 +1191,8 @@
         {
           "week": 14,
           "categories": [
-            "NOM"
+            "NOM",
+            "EVI"
           ],
           "nominates": [],
           "nomination_detail": []
@@ -2688,12 +2678,12 @@
     {
       "id": "23",
       "name": "Rama Krishna",
-      "dial_number": "",
-      "title": null,
+      "dial_number": "7288878583",
+      "title": "TTF Winner",
       "start_date": "2026-10-11",
       "full_image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/telugu/season10/participants/23_pp.png",
       "image": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/images/shows/telugu/season10/participants/23.png",
-      "order": null,
+      "order": "1",
       "re_entry_date": null,
       "re_evicted_date": null,
       "eliminated_date": null,
