@@ -1,10 +1,34 @@
 {
   "timelines": [
     {
+      "date": "2026-12-18",
+      "title": "Finale Week Build-Up & Voting Underway",
+      "message": "With only 2 days left to the grand finale, the Top 5 finalists (Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya, Vinoth Babu) continue in the house. Vinoth Babu is the final captain. Unofficial voting trends heavily favour TTF Vasan. Grand Finale is scheduled for Sunday, 20 December 2026 at 6:00 PM IST on Star Vijay and JioHotstar.",
+      "tag": "Finale Build-up"
+    },
+    {
+      "date": "2026-12-16 / 2026-12-17",
+      "title": "Emotional Moments & Tasks in Finale Week",
+      "message": "Housemates get emotional after watching special videos. Jason and TTF Vasan share mutual respect moments. Clashes occur, including Muniyammal (returned) confronting Ansar over interview comments and arguments during Five Star tasks involving Lakshmi Priya. Atmosphere remains intense ahead of the finale.",
+      "tag": "Drama / Task"
+    },
+    {
+      "date": "2026-12-14 / 2026-12-15",
+      "title": "Evicted Contestants Return + Final Captaincy",
+      "message": "On Day 99–100, several evicted contestants (including Mukesh, Shama, Karishma, Ansar, Shathiga, Muthazhagi and others) re-enter the house for a reunion. Clash between TTF Vasan and Jason over final-week leadership. Vinoth Babu is chosen as the last captain of the season. Emotional conversations and unresolved issues surface.",
+      "tag": "Reunion"
+    },
+    {
+      "date": "2026-12-12 / 2026-12-13",
+      "title": "Muniyammal Evicted – Top 5 Finalists Confirmed",
+      "message": "In the Day 98 / Week 14 Weekend episode, Muniyammal (Muniyamma) receives the lowest public votes and is evicted. This confirms the season’s Top 5 finalists: Jason Kaushi (already first finalist via Ticket to Finale), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Vijay Sethupathi questions Jason regarding Vasan’s earlier captaincy.",
+      "tag": "Eviction"
+    },
+    {
       "date": "2026-12-10",
-      "title": "Prithvi Exits with ₹11.5L Money Box",
-      "message": "Prithvi accepts the ₹11.5 Lakh Money Box cash offer and successfully exits the Bigg Boss house ahead of the grand finale.",
-      "tag": "Twist"
+      "title": "Prithvinath Walks Out with ₹11.5 Lakh Money Box",
+      "message": "Prithvinath (Prithvi) secures both keys to the Money Box and voluntarily exits the house with ₹11.5 lakh cash prize, ending his journey before the final eviction of the week. This reduces the numbers further as the season heads into finale mode.",
+      "tag": "Walkout / Twist"
     },
     {
       "date": "2026-12-08",
@@ -20,80 +44,38 @@
     },
     {
       "date": "2026-12-06",
-      "title": "Jason Kaushi Wins Ticket to Finale Pass",
-      "message": "Despite scoring 0 points in the 'Auto Karan' task and facing heavy social media backlash, Jason Kaushi secures the Ticket to Finale pass after receiving support from housemates to win the TTF pass.",
-      "tag": "Twist"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Ticket to Finale Task: Auto Karan Results",
-      "message": "In the Ticket to Finale 'Auto Karan' task, Vinoth Babu takes 1st place with 8 points, followed by Adavadi Ansar (7 pts), TTF Vasan (6 pts), Prithvi (6 pts), Lakshmi Priya (4 pts), Muniyammal (3 pts), Dhanya (2 pts), and Jason (0 pts).",
-      "tag": "Task"
+      "title": "Jason Kaushi Wins Ticket to Finale Pass & Ansar Evicted",
+      "message": "Jason Kaushi tops the Ticket to Finale leaderboard (53 points) and becomes the season’s first confirmed finalist after winning the final Cube Challenge, despite scoring 0 points in the 'Auto Karan' task. In the same week, Adavadi Ansar is evicted after receiving the lowest public votes.",
+      "tag": "Twist / Eviction"
     },
     {
       "date": "2026-12-05",
       "title": "Vijay Sethupathi Addresses Jason-Vasan Clash & Red Card Demands",
-      "message": "Despite public and house demands for a red card against Jason over the physical incident, host Vijay Sethupathi dismisses the red card issue, focusing instead on property damage and framing it as a personal dispute between TTF Vasan and Jason. When TTF Vasan questions VJS on how he would react in that situation, VJS brushes it off by stating he passed out from that topic, causing the studio crowd to erupt in support of TTF Vasan.",
+      "message": "Despite public and house demands for a red card against Jason over the physical incident, host Vijay Sethupathi dismisses the red card issue, focusing instead on property damage and framing it as a personal dispute between TTF Vasan and Jason.",
       "tag": "Host"
     },
     {
-      "date": "2026-12-05",
-      "title": "TTF Task 8: Roll it and Catch it Results",
-      "message": "In TTF Task 8 ('Roll it and Catch it'), Prithvi secures 1st place with 1 point, followed by LakshmiPriya (2 pts), Dhanya (3 pts), Muniyammal (4 pts), TTF Vasan (5 pts), Jason (6 pts), Adavadi Ansar (7 pts), and Vinoth Babu (8 pts).",
+      "date": "2026-12-04",
+      "title": "Ticket to Finale Tasks: Blind Spot & Rope & Block Results",
+      "message": "In the 'Blind Spot' task, Dhanya tops the scoreboard with 8 points, followed by LakshmiPriya (7 pts), Ansar (6 pts), Jason (5 pts), TTF Vasan (4 pts), Prithvi (3 pts), Vinoth (2 pts), and Muniyammal (1 pt).",
       "tag": "Task"
     },
     {
       "date": "2026-12-03",
       "title": "Major Clash During Autokaran Task & Red Card Demands",
-      "message": "A major physical scuffle occurs during 'Autokaran: The Night Ride' as Jason pushes TTF Vasan out of the auto. Jason later apologizes, but the incident sparks massive fan backlash and demands for a red card against Jason. House discussions highlight strategies and high tempers across ongoing Ticket to Finale challenges.",
+      "message": "A major physical scuffle occurs during 'Autokaran: The Night Ride' as Jason pushes TTF Vasan out of the auto. Jason later apologizes, but the incident sparks massive fan backlash and demands for a red card against Jason.",
       "tag": "Conflict"
     },
     {
-      "date": "2026-12-04",
-      "title": "Ticket to Finale Task: Blind Spot Task Results",
-      "message": "In the 'Blind Spot' task, Dhanya tops the scoreboard with 8 points, followed by LakshmiPriya (7 pts), Adavadi Ansar (6 pts), Jason (5 pts), TTF Vasan (4 pts), Prithvi (3 pts), Vinoth Babu (2 pts), and Muniyammal (1 pt).",
-      "tag": "Task"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Ticket to Finale Task 6: Rope & Block Task Results",
-      "message": "In TTF Task 6 ('Rope & Block Task'), Jason leads with 8 points, followed by TTF Vasan (7 pts), LakshmiPriya (6 pts), Dhanya (5 pts), Muniyammal (4 pts), while Prithvi, Adavadi Ansar, and Vinoth Babu score 0 points.",
-      "tag": "Task"
-    },
-    {
       "date": "2026-12-02",
-      "title": "Ticket to Finale Tasks 1-5 Consolidated Points Table Standings",
-      "message": "Bigg Boss consolidates the points table across Tasks 1-5: 1st Place: Jason (34 pts), 2nd Place: Prithvi (31 pts), 3rd Place: Dhanya (27 pts, including +8 Build-Up Advantage), 4th Place: LakshmiPriya (26 pts), 5th Place: Adavadi Ansar (25 pts), 6th Place: TTF Vasan (24 pts), 7th Place: Vinoth Babu (14 pts), and 8th Place: Muniyammal (8 pts). Note: Auto task points not included.",
-      "tag": "Task"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Ticket to Finale Task 5: Hand Free Task Results",
-      "message": "In TTF Task 5 ('Hand Free'), Prithvi secures 1st place with 8 points, followed by Adavadi Ansar (7 pts), LakshmiPriya (6 pts), Jason (5 pts), Vinoth Babu (4 pts), TTF Vasan (3 pts), Muniyammal (2 pts), and Dhanya (1 pt).",
-      "tag": "Task"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Ticket to Finale Task 4: Memory Power Task Results",
-      "message": "In TTF Task 4 ('Memory Power'), LakshmiPriya tops the challenge with 8 points, followed by Prithvi (7 pts), Dhanya (7 pts), Jason (5 pts), Vinoth Babu (4 pts), Adavadi Ansar (3 pts), TTF Vasan (3 pts), and Muniyammal (3 pts).",
-      "tag": "Task"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Ticket to Finale Task 3: Tower Power Task Results",
-      "message": "In TTF Task 3 ('Tower Power'), Jason takes 1st rank with 8 points, followed by TTF Vasan (7 pts), LakshmiPriya (6 pts), Prithvi (5 pts), Adavadi Ansar (4 pts), Dhanya (3 pts), Muniyammal (2 pts), and Vinoth Babu (1 pt).",
+      "title": "Ticket to Finale Tasks 1-5 Standings (Tower & Memory Power)",
+      "message": "Bigg Boss consolidates points across TTF Tasks 1 to 5 (including Tower Power, Memory Power, and Hand Free tasks), showing Jason, Prithvi, Dhanya, and Lakshmi Priya leading the scoreboard.",
       "tag": "Task"
     },
     {
       "date": "2026-12-01",
-      "title": "Ticket to Finale Task 2: Dizzy Dog Task Results",
-      "message": "In TTF Task 2 ('Dizzy Dog'), Jason wins 1st place with 8 points, followed by Adavadi Ansar (7 pts), Dhanya (6 pts), TTF Vasan (5 pts), Prithvi (4 pts), LakshmiPriya (3 pts), while Vinoth Babu and Muniyammal score 0 points.",
-      "tag": "Task"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Ticket to Finale Task 1: Killer Coin Elimination Challenge",
-      "message": "In TTF Task 1 ('Killer Coin'), housemates compete across 7 knockout rounds. Jason survives as the sole winner (8 pts). Knockout order & points: Round 1 - Muniyammal (1 pt), Round 2 - Dhanya (2 pts + 8 Build-up bonus = 10 pts), Round 3 - LakshmiPriya (3 pts), Round 4 - Adavadi Ansar (4 pts), Round 5 - Vinoth Babu (5 pts), Round 6 - TTF Vasan (6 pts), Round 7 - Prithvi (7 pts).",
+      "title": "Ticket to Finale Tasks 1 & 2 (Killer Coin & Dizzy Dog)",
+      "message": "In TTF Task 1 ('Killer Coin') with 7 knockout rounds, Jason survives as the sole winner. In TTF Task 2 ('Dizzy Dog'), Jason wins 1st place with 8 points, followed by Ansar (7 pts), Dhanya (6 pts), and TTF Vasan (5 pts).",
       "tag": "Task"
     },
     {
@@ -516,7 +498,6 @@
       "message": "Akshitha hit TTF Vasan with a pan during the Quick Gun Cowboys raid, but she consistently refused to accept responsibility. Social media erupted with outrage, demanding a Red Card eviction for Akshitha.",
       "tag": "Conflict"
     },
-
     {
       "date": "2026-10-27",
       "title": "Quick Gun CowBoys vs Mine Mafia Weekly Task",
@@ -1004,6 +985,26 @@
     {
       "tag": "Evicted",
       "color": "#F44336"
+    },
+    {
+      "tag": "Finale Build-up",
+      "color": "#FFB300"
+    },
+    {
+      "tag": "Drama / Task",
+      "color": "#2196F3"
+    },
+    {
+      "tag": "Reunion",
+      "color": "#8E24AA"
+    },
+    {
+      "tag": "Walkout / Twist",
+      "color": "#4CAF50"
+    },
+    {
+      "tag": "Twist / Eviction",
+      "color": "#E91E63"
     }
   ]
 }
