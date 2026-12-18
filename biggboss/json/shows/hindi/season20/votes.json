@@ -583,32 +583,32 @@
         },
         {
           "week": 15,
-          "totalVotes": 92316,
+          "totalVotes": 306778,
           "players": [
             {
               "id": 8,
-              "vote": 49031,
-              "percentage": 53.0
+              "vote": 136157,
+              "percentage": 44.0
             },
             {
               "id": 3,
-              "vote": 18677,
-              "percentage": 20.0
+              "vote": 82294,
+              "percentage": 27.0
             },
             {
               "id": 10,
-              "vote": 12161,
-              "percentage": 13.0
+              "vote": 52428,
+              "percentage": 17.0
             },
             {
               "id": 12,
-              "vote": 7667,
-              "percentage": 8.0
+              "vote": 22629,
+              "percentage": 7.0
             },
             {
               "id": 11,
-              "vote": 4780,
-              "percentage": 5.0
+              "vote": 13270,
+              "percentage": 4.0
             }
           ]
         }
