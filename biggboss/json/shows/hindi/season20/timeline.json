@@ -3,11 +3,53 @@
     {
       "date": "2026-12-11",
       "title": "Qazi Touqeer Wins Ticket to Finale Pass",
-      "message": "In the Ticket to Finale final rounds, Qazi Touqeer receives 4 votes in the 'Most Deserving Contestant' round for a direct entry into the final. Yung DSA defeats Amrapali in Round 1. In the high-stakes final round between Qazi and Yung DSA, Sanchalak Kanika Mann declares Qazi Touqeer the winner of the Ticket to Finale pass.",
+      "message": "In the Ticket to Finale final rounds, Qazi Touqeer receives 4 votes in the 'Most Deserving Contestant' round for a direct entry into the final. Yung DSA defeats Amrapali in Round 1. In the high-stakes final round between Qazi and Yung DSA, Sanchalak Kanika Mann declares Qazi Touqeer the winner of the Ticket to Finale pass, making him the first confirmed finalist of the season.",
       "tag": "Twist"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
+      "title": "Kanika Mann Evicted on Weekend Ka Vaar",
+      "message": "During Weekend Ka Vaar, Salman Khan questions Kanika Mann about her changing behaviour, growing distance from housemates, and equations with others. An HR task brings out personal disagreements. Qazi’s Ticket to Finale win is highlighted. Kanika Mann is eliminated, leaving the remaining contestants (especially Gullu) emotional as she bids farewell.",
+      "tag": "Eviction"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Govinda Guest Appearance & Karma Calculator Task; Mid-Week Eviction Announced",
+      "message": "Salman hosts multiple tasks including Use-and-Throw (exposing fake friendships and double standards, with Scout frequently named as used) and a horror-themed challenge. Special guests Govinda and son Yashvardhan entertain with dance and interactions. In the Karma Calculator task, Qazi is declared the contestant with the most good deeds while Gullu is named for the most bad deeds. Salman announces that one more contestant will be eliminated before the grand finale.",
+      "tag": "Task / Guest"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "BB Wrap-Up Party – Ex-Contestants Return",
+      "message": "Finale week begins with a special Wrap-Up/Reunion Party. Former contestants including Love Gill, Kanika Mann, Mahhi Vij, Uditi Singh, Aasif Khan, Manish Goel, Mary Kom, Rhiti Tiwari and others re-enter the house. Emotional reunions, confrontations (Love Gill calls out Yung DSA and Amrapali), and reconciliations take place. Aasif helps reunite Scout OP and Yung DSA. Qazi and Manish recreate their viral ‘professor’ moment.",
+      "tag": "Reunion"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Media Press Conference Starts",
+      "message": "The top 6 (Qazi Touqeer, Scout OP, Gullu, Arishfa Khan, Yung DSA, Amrapali Dubey) face journalists in an intense media round. Tough questions are asked about their gameplay, controversial statements, relationships, and house behaviour. Scout and Qazi come under particularly heavy scrutiny.",
+      "tag": "Media Round"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Media Round Continues – Late Night Tension",
+      "message": "Journalists continue grilling the contestants. Scout faces questions about family and past remarks involving Love Gill. Qazi is questioned on double standards and jokes. Atmosphere builds toward the mid-week eviction with a midnight-style surprise feel.",
+      "tag": "Media Round"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Amrapali Dubey Evicted – Top 5 Finalists Revealed",
+      "message": "In Episode 103, Bigg Boss announces the finalists one by one using covered portraits in the garden. Qazi (already safe via Ticket to Finale), Scout OP, Gullu, Arishfa Khan and Yung DSA make the Top 5. Amrapali Dubey is eliminated in a mid-week eviction. Emotional farewell follows, especially with Yung DSA. Finalists do a mirror task reflecting on their journeys. Voting for the winner officially opens.",
+      "tag": "Eviction / Finale"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Top 5 in House – Finale Build-Up & Voting",
+      "message": "With only 2 days left to the grand finale, the Top 5 (Qazi Touqeer, Scout OP, Gullu, Arishfa Khan, Yung DSA) continue light house activities, pranks and minor arguments. Audience voting is active. Unofficial trends currently show Qazi and Yung leading, while Scout, Gullu and Arishfa are reported in the lower ranks. Grand Finale is on Sunday, 20 December 2026 (JioHotstar 9 PM IST / Colors TV 10:30 PM IST).",
+      "tag": "Finale Build-up"
+    },
+    {
+      "date": "2026-12-03",
       "title": "Gullu and Kanika Eliminated from Ticket to Finale",
       "message": "In the Ticket to Finale rounds, Yung DSA chooses Scout to play in his place. Scout wins that round and eliminates Kanika Mann. Gullu then misses an audio-clip question and is eliminated from the race as well. Arishfa Khan says she has 11 cats, not the 10 Gullu named, and the disagreement with Gullu and Kanika ends the earlier round. Both remain in the house.",
       "tag": "Task"
@@ -809,6 +851,26 @@
     {
       "tag": "Family",
       "color": "#8BC34A"
+    },
+    {
+      "tag": "Task / Guest",
+      "color": "#00BCD4"
+    },
+    {
+      "tag": "Reunion",
+      "color": "#8E24AA"
+    },
+    {
+      "tag": "Media Round",
+      "color": "#3F51B5"
+    },
+    {
+      "tag": "Eviction / Finale",
+      "color": "#D32F2F"
+    },
+    {
+      "tag": "Finale Build-up",
+      "color": "#FFB300"
     }
   ]
 }

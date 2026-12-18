@@ -1000,6 +1000,10 @@
     {
       "tag": "TTF Build Up Task",
       "color": "#D97706"
+    },
+    {
+      "tag": "Evicted",
+      "color": "#F44336"
     }
   ]
 }
