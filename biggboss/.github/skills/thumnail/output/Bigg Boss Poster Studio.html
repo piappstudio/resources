@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<!-- saved from url=(0113)https://ais-dev-dbtd3orgb5leiwzxezo3z2-323633479983.us-west1.run.app/raw/biggboss/reporting/poster_generator.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bigg Boss Poster Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Bigg Boss Poster Studio_files/css2" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --panel: #171a23;
+      --panel-2: #1f2330;
+      --border: #2c3142;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #e6b85c;
+      --accent-dark: #b88428;
+      --accent-ink: #171206;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 24px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(230, 184, 92, 0.5);
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .show-switcher {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .show-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .show-btn:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .show-btn.active {
+      background: var(--panel-2);
+      color: var(--text);
+      box-shadow: 0 0 0 1px var(--border);
+    }
+
+    .show-btn[data-show="tamil10"].active {
+      background: #4b121c;
+      color: #fde4a8;
+      box-shadow: 0 0 0 1px #c4813a;
+    }
+
+    .show-btn[data-show="hindi20"].active {
+      background: #2c164c;
+      color: #f6dc9c;
+      box-shadow: 0 0 0 1px #9f4f96;
+    }
+
+    .show-btn[data-show="telugu10"].active {
+      background: linear-gradient(90deg, #5a1622, #12315f);
+      color: #fce49e;
+      box-shadow: 0 0 0 1px #d9a441;
+    }
+
+    .btn-download {
+      appearance: none;
+      border: none;
+      background: linear-gradient(135deg, #f3d27d, #d39d3b);
+      color: var(--accent-ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 150ms ease, filter 150ms ease;
+    }
+
+    .btn-download:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    .btn-download:active {
+      transform: translateY(0);
+    }
+
+    .btn-download:focus-visible,
+    .show-btn:focus-visible,
+    .preset-btn:focus-visible,
+    .contestant-card:focus-visible,
+    .seg-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 24px;
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 24px;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #d1d5db;
+      letter-spacing: 0.03em;
+      margin: 0;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .field input[type="text"],
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      padding: 9px 12px;
+      transition: border-color 150ms ease;
+    }
+
+    .field select {
+      cursor: pointer;
+    }
+
+    .field input[type="text"]:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .preset-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .preset-btn {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: #d1d5db;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 150ms ease, color 150ms ease, background 150ms ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .preset-btn.active {
+      background: rgba(230, 184, 92, 0.16);
+      border-color: var(--accent);
+      color: #fce29f;
+    }
+
+    .contestant-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      max-height: 230px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .contestant-grid::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .contestant-grid::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 99px;
+    }
+
+    .contestant-card {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 6px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--text);
+      text-align: center;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+
+    .contestant-card:hover {
+      border-color: rgba(230, 184, 92, 0.6);
+    }
+
+    .contestant-card.selected {
+      border-color: var(--accent);
+      background: rgba(230, 184, 92, 0.12);
+    }
+
+    .contestant-card img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contestant-name {
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .contestant-meta {
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .seg-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      padding: 4px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .seg-btn.active {
+      background: var(--panel-2);
+      color: var(--text);
+    }
+
+    .toggle-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .toggle-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #d1d5db;
+      cursor: pointer;
+    }
+
+    .toggle-item input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .upload-btn {
+      appearance: none;
+      background: var(--bg);
+      border: 1px dashed var(--border);
+      color: #d1d5db;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: center;
+      transition: border-color 150ms ease;
+    }
+
+    .upload-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      position: sticky;
+      top: 84px;
+    }
+
+    .canvas-frame {
+      width: 100%;
+      max-width: 680px;
+      background: #08090d;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    canvas#posterCanvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .stage-actions {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .status-msg {
+      color: #fce29f;
+      font-weight: 500;
+    }
+
+    @media (max-width: 1024px) {
+      .workspace {
+        grid-template-columns: 1fr;
+        padding: 16px;
+      }
+
+      .stage {
+        position: static;
+        order: -1;
+      }
+
+      .topbar {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .show-switcher {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .show-btn {
+        flex: 1;
+        text-align: center;
+        padding: 8px 6px;
+        font-size: 12px;
+      }
+    }
+  </style>
+<script src="./Bigg Boss Poster Studio_files/_aistudio-iframe.js"></script></head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./Bigg Boss Poster Studio_files/app-icon.png" alt="Bigg Boss App Icon">
+      <h1 class="brand-title">Poster Studio</h1>
+    </div>
+
+    <nav class="show-switcher" aria-label="Select Show">
+      <button type="button" class="show-btn active" data-show="tamil10">Tamil 10</button>
+      <button type="button" class="show-btn" data-show="hindi20">Hindi 20</button>
+      <button type="button" class="show-btn" data-show="telugu10">Telugu 10</button>
+    </nav>
+
+    <button type="button" class="btn-download" id="downloadBtnTop">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      <span>Download PNG</span>
+    </button>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <div class="section">
+        <h2 class="section-title">Contestant Photo</h2>
+        <div class="field">
+          <input type="text" id="contestantSearch" placeholder="Search contestant by name...">
+        </div>
+        <div class="contestant-grid" id="contestantGrid"><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/1.png" alt="LakshmiPriya" loading="lazy">
+          <span class="contestant-name">LakshmiPriya</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/2.png" alt="Shathiga" loading="lazy">
+          <span class="contestant-name">Shathiga</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/3.png" alt="Prithivi" loading="lazy">
+          <span class="contestant-name">Prithivi</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/4.png" alt="Javeed Sheriff" loading="lazy">
+          <span class="contestant-name">Javeed Sheriff</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card selected">
+          <img src="./Bigg Boss Poster Studio_files/5.png" alt="Jason Kaushi" loading="lazy">
+          <span class="contestant-name">Jason Kaushi</span>
+          <span class="contestant-meta">Finalist</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/6.png" alt="Muniyammal" loading="lazy">
+          <span class="contestant-name">Muniyammal</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/7.png" alt="Shama" loading="lazy">
+          <span class="contestant-name">Shama</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/8.png" alt="Ashmitha" loading="lazy">
+          <span class="contestant-name">Ashmitha</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/9.png" alt="Muthazhagi" loading="lazy">
+          <span class="contestant-name">Muthazhagi</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/10.png" alt="Avinash Ashok" loading="lazy">
+          <span class="contestant-name">Avinash Ashok</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/11.png" alt="Vinodh Babu" loading="lazy">
+          <span class="contestant-name">Vinodh Babu</span>
+          <span class="contestant-meta">Finalist</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/12.png" alt="Black Pandi" loading="lazy">
+          <span class="contestant-name">Black Pandi</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/13.png" alt="Chandini" loading="lazy">
+          <span class="contestant-name">Chandini</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/14.png" alt="Savinya" loading="lazy">
+          <span class="contestant-name">Savinya</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/15.png" alt="Raaghav" loading="lazy">
+          <span class="contestant-name">Raaghav</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/16.png" alt="Kumaran" loading="lazy">
+          <span class="contestant-name">Kumaran</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/17.png" alt="Dhanya Pallath" loading="lazy">
+          <span class="contestant-name">Dhanya Pallath</span>
+          <span class="contestant-meta">Finalist</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/18.png" alt="Mukesh.K" loading="lazy">
+          <span class="contestant-name">Mukesh.K</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/19.png" alt="Adavadi Ansar" loading="lazy">
+          <span class="contestant-name">Adavadi Ansar</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/20.png" alt="Manivannan" loading="lazy">
+          <span class="contestant-name">Manivannan</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/21.png" alt="Anandhi Ajay" loading="lazy">
+          <span class="contestant-name">Anandhi Ajay</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/22.png" alt="TTF Vasan" loading="lazy">
+          <span class="contestant-name">TTF Vasan</span>
+          <span class="contestant-meta">Finalist</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/23.png" alt="Karishma" loading="lazy">
+          <span class="contestant-name">Karishma</span>
+          <span class="contestant-meta">Evicted</span>
+        </button><button type="button" class="contestant-card">
+          <img src="./Bigg Boss Poster Studio_files/24.png" alt="Akshitha Ashok" loading="lazy">
+          <span class="contestant-name">Akshitha Ashok</span>
+          <span class="contestant-meta">Evicted</span>
+        </button></div>
+        <label class="upload-btn" for="customPhotoInput">
+          Or upload custom photo
+          <input type="file" id="customPhotoInput" accept="image/*" hidden="">
+        </label>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Poster Text &amp; Awards</h2>
+
+        <div class="field">
+          <label for="awardInput">Award Title</label>
+          <input type="text" id="awardInput" value="WINNER" placeholder="e.g. WINNER, 1ST RUNNER-UP, BEST ENTERTAINER">
+          <div class="preset-grid" id="awardPresets">
+            <button type="button" class="preset-btn active" data-award="WINNER">Winner</button>
+            <button type="button" class="preset-btn" data-award="1ST RUNNER-UP">1st Runner-Up</button>
+            <button type="button" class="preset-btn" data-award="2ND RUNNER-UP">2nd Runner-Up</button>
+            <button type="button" class="preset-btn" data-award="3RD RUNNER-UP">3rd Runner-Up</button>
+            <button type="button" class="preset-btn" data-award="4TH RUNNER-UP">4th Runner-Up</button>
+            <button type="button" class="preset-btn" data-award="TICKET TO FINALE">Ticket to Finale</button>
+            <button type="button" class="preset-btn" data-award="MONEY BOX WINNER">Money Box</button>
+            <button type="button" class="preset-btn" data-award="PEOPLE'S CHOICE">People's Choice</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="contestantSelect">Contestant Name</label>
+          <select id="contestantSelect" aria-label="Select contestant name"><optgroup label="Finalists / Active"><option value="5">Jason Kaushi</option><option value="11">Vinodh Babu</option><option value="17">Dhanya Pallath</option><option value="22">TTF Vasan</option></optgroup><optgroup label="Evicted Contestants"><option value="1">LakshmiPriya</option><option value="2">Shathiga</option><option value="3">Prithivi</option><option value="4">Javeed Sheriff</option><option value="6">Muniyammal</option><option value="7">Shama</option><option value="8">Ashmitha</option><option value="9">Muthazhagi</option><option value="10">Avinash Ashok</option><option value="12">Black Pandi</option><option value="13">Chandini</option><option value="14">Savinya</option><option value="15">Raaghav</option><option value="16">Kumaran</option><option value="18">Mukesh.K</option><option value="19">Adavadi Ansar</option><option value="20">Manivannan</option><option value="21">Anandhi Ajay</option><option value="23">Karishma</option><option value="24">Akshitha Ashok</option></optgroup></select>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="titleInput">Show Title</label>
+            <input type="text" id="titleInput" value="BIGG BOSS TAMIL 10">
+          </div>
+          <div class="field">
+            <label for="kickerInput">Ribbon Text</label>
+            <input type="text" id="kickerInput" value="CONGRATULATIONS!">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="subtitleInput">Award Note / Subtitle</label>
+          <input type="text" id="subtitleInput" placeholder="Optional e.g. Grand Finale · ₹50 Lakh Prize">
+        </div>
+
+        <div class="field">
+          <label for="footerInput">Footer Branding</label>
+          <input type="text" id="footerInput" value="Bigg Boss Tracker · Pi App Studio">
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Layout &amp; Assets</h2>
+        <div class="field">
+          <label>Poster Format</label>
+          <div class="seg-group">
+            <button type="button" class="seg-btn active" data-ratio="square">Square 1:1</button>
+            <button type="button" class="seg-btn" data-ratio="portrait">Portrait 4:5</button>
+          </div>
+        </div>
+
+        <div class="toggle-list">
+          <label class="toggle-item">
+            <span>Include App Icon</span>
+            <input type="checkbox" id="toggleAppIcon" checked="">
+          </label>
+          <label class="toggle-item">
+            <span>Include Show Logo</span>
+            <input type="checkbox" id="toggleShowLogo" checked="">
+          </label>
+          <label class="toggle-item">
+            <span>Include Laurel Wreaths</span>
+            <input type="checkbox" id="toggleLaurels" checked="">
+          </label>
+        </div>
+
+      </div>
+    </aside>
+
+    <section class="stage">
+      <div class="canvas-frame">
+        <canvas id="posterCanvas" width="1200" height="1200"></canvas>
+      </div>
+      <div class="stage-actions">
+        <span id="posterDims">1200 × 1200 px PNG · Ready to export</span>
+        <span class="status-msg" id="statusMsg"></span>
+        <button type="button" class="btn-download" id="downloadBtnBottom">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download PNG</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const SHOWS = {
+      tamil10: {
+        id: '6',
+        key: 'tamil10',
+        label: 'Tamil 10',
+        defaultTitle: 'BIGG BOSS TAMIL 10',
+        seasonTag: 'SEASON 10 · GRAND FINALE',
+        logo: '/raw/biggboss/images/shows/tamil/season10/logo.png',
+        theme: {
+          bgCenter: '#3d0c16',
+          bgMid: '#1c050a',
+          bgEdge: '#090204',
+          curtainLeft: '#4e0f1c',
+          curtainRight: '#4e0f1c',
+          spotlightLeft: 'rgba(255, 198, 102, 0.24)',
+          spotlightRight: 'rgba(220, 120, 62, 0.18)',
+          haloInner: 'rgba(255, 215, 125, 0.62)',
+          haloMid: 'rgba(196, 105, 42, 0.28)',
+          ribbonA: '#6b1223',
+          ribbonB: '#3a0812',
+          plaqueA: '#5f0f1e',
+          plaqueB: '#2b050c',
+          goldLight: '#fff0bd',
+          goldMid: '#e6b85c',
+          goldDark: '#9e6b22',
+          accentGlow: 'rgba(230, 184, 92, 0.48)',
+          particlePalette: ['#ffe6a3', '#e6b85c', '#d87b48', '#ffffff'],
+        },
+      },
+      hindi20: {
+        id: '5',
+        key: 'hindi20',
+        label: 'Hindi 20',
+        defaultTitle: 'BIGG BOSS HINDI 20',
+        seasonTag: 'SEASON 20 · GRAND FINALE',
+        logo: '/raw/biggboss/images/shows/hindi/season20/logo.png',
+        theme: {
+          bgCenter: '#2f144f',
+          bgMid: '#150927',
+          bgEdge: '#07030e',
+          curtainLeft: '#3a1454',
+          curtainRight: '#24184e',
+          spotlightLeft: 'rgba(214, 118, 224, 0.22)',
+          spotlightRight: 'rgba(92, 200, 218, 0.16)',
+          haloInner: 'rgba(248, 216, 134, 0.58)',
+          haloMid: 'rgba(148, 72, 168, 0.30)',
+          ribbonA: '#4e1d6e',
+          ribbonB: '#260c3b',
+          plaqueA: '#3d155c',
+          plaqueB: '#1b072b',
+          goldLight: '#fff2c9',
+          goldMid: '#e9bd62',
+          goldDark: '#a06e1f',
+          accentGlow: 'rgba(202, 128, 222, 0.42)',
+          particlePalette: ['#fce6a4', '#df8fe6', '#72d4e2', '#ffffff'],
+        },
+      },
+      telugu10: {
+        id: '7',
+        key: 'telugu10',
+        label: 'Telugu 10',
+        defaultTitle: 'BIGG BOSS TELUGU 10',
+        seasonTag: 'SEASON 10 · GRAND FINALE',
+        logo: '/raw/biggboss/images/shows/telugu/season10/logo.png',
+        theme: {
+          bgCenter: '#1b1d34',
+          bgMid: '#0c0f1d',
+          bgEdge: '#04060c',
+          curtainLeft: '#5c111e',
+          curtainRight: '#0f3366',
+          spotlightLeft: 'rgba(232, 70, 74, 0.28)',
+          spotlightRight: 'rgba(54, 148, 240, 0.28)',
+          haloInner: 'rgba(252, 218, 126, 0.58)',
+          haloMid: 'rgba(180, 120, 88, 0.26)',
+          ribbonA: '#751722',
+          ribbonB: '#14386e',
+          plaqueA: '#132445',
+          plaqueB: '#3b0e18',
+          goldLight: '#fff1bc',
+          goldMid: '#f0c05a',
+          goldDark: '#a6721c',
+          accentGlow: 'rgba(240, 192, 90, 0.45)',
+          particlePalette: ['#ffe394', '#ff7b7b', '#6ab8ff', '#ffffff'],
+        },
+      },
+    };
+
+    const APP_ICON_URL = '/raw/biggboss/.github/skills/thumnail/reference/app-icon.png';
+
+    const state = {
+      showKey: 'tamil10',
+      ratio: 'square',
+      participants: [],
+      selectedParticipantId: null,
+      customPhotoUrl: null,
+      title: SHOWS.tamil10.defaultTitle,
+      kicker: 'CONGRATULATIONS!',
+      contestantName: '',
+      award: 'WINNER',
+      subtitle: 'Grand Finale · 2026',
+      footer: 'Bigg Boss Tracker · Pi App Studio',
+      showAppIcon: true,
+      showLogo: true,
+      showLaurels: true,
+    };
+
+    const imageCache = new Map();
+    const canvas = document.getElementById('posterCanvas');
+    const ctx = canvas.getContext('2d');
+
+    // Deterministic seeded confetti particles
+    function mulberry32(seed) {
+      let a = seed;
+      return function () {
+        a |= 0;
+        a = (a + 0x6d2b79f5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    const PARTICLES = (() => {
+      const rand = mulberry32(20261220);
+      const arr = [];
+      for (let i = 0; i < 85; i++) {
+        arr.push({
+          x: rand(),
+          y: rand(),
+          r: 1.5 + rand() * 4.5,
+          a: 0.25 + rand() * 0.65,
+          kind: rand() > 0.72 ? 'diamond' : 'dot',
+          colorIdx: Math.floor(rand() * 4),
+          rot: rand() * Math.PI,
+        });
+      }
+      return arr;
+    })();
+
+    function loadImage(src) {
+      if (!src) return Promise.resolve(null);
+      if (imageCache.has(src)) return imageCache.get(src);
+      const p = new Promise((resolve) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = src;
+      });
+      imageCache.set(src, p);
+      return p;
+    }
+
+    function makeGoldGradient(x0, y0, x1, y1, t) {
+      const g = ctx.createLinearGradient(x0, y0, x1, y1);
+      g.addColorStop(0, t.goldDark);
+      g.addColorStop(0.28, t.goldLight);
+      g.addColorStop(0.52, t.goldMid);
+      g.addColorStop(0.76, t.goldLight);
+      g.addColorStop(1, t.goldDark);
+      return g;
+    }
+
+    function drawCornerOrnament(cx, cy, sx, sy, color) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(sx, sy);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 3;
+
+      ctx.beginPath();
+      ctx.moveTo(0, 62);
+      ctx.lineTo(0, 0);
+      ctx.lineTo(62, 0);
+      ctx.stroke();
+
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(10, 44);
+      ctx.lineTo(10, 10);
+      ctx.lineTo(44, 10);
+      ctx.stroke();
+
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(22, 6);
+      ctx.lineTo(28, 12);
+      ctx.lineTo(22, 18);
+      ctx.lineTo(16, 12);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(10, 10, 4.5, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    function drawLaurelWreath(cx, cy, radius, side, t) {
+      const leafCount = 13;
+      const startAngle = side === -1 ? Math.PI * 0.68 : Math.PI * 0.32;
+      const endAngle = side === -1 ? Math.PI * 1.24 : -Math.PI * 0.24;
+
+      ctx.save();
+      // Main curved stem
+      ctx.strokeStyle = makeGoldGradient(cx - radius, cy - radius, cx + radius, cy + radius, t);
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(cx, cy, radius, startAngle, endAngle, side === 1);
+      ctx.stroke();
+
+      for (let i = 0; i < leafCount; i++) {
+        const u = i / (leafCount - 1);
+        const angle = startAngle + (endAngle - startAngle) * u;
+        const lx = cx + Math.cos(angle) * radius;
+        const ly = cy + Math.sin(angle) * radius;
+        const size = 24 - Math.abs(u - 0.5) * 14;
+
+        // Outer leaf & inner leaf pair
+        for (const dir of [-1, 1]) {
+          ctx.save();
+          ctx.translate(lx, ly);
+          ctx.rotate(angle + (dir === 1 ? 0.55 : -0.55) + (side === -1 ? -Math.PI / 2 : Math.PI / 2));
+          const lg = ctx.createLinearGradient(0, 0, size * 1.4, 0);
+          lg.addColorStop(0, t.goldDark);
+          lg.addColorStop(0.55, t.goldLight);
+          lg.addColorStop(1, t.goldMid);
+          ctx.fillStyle = lg;
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.quadraticCurveTo(size * 0.65, -size * 0.42, size * 1.45, 0);
+          ctx.quadraticCurveTo(size * 0.65, size * 0.42, 0, 0);
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+      ctx.restore();
+    }
+
+    function drawRoundedRectPath(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function drawCurtains(W, H, t) {
+      // Left curtain folds
+      for (let i = 0; i < 4; i++) {
+        const w = W * (0.14 - i * 0.024);
+        const cg = ctx.createLinearGradient(0, 0, w, 0);
+        cg.addColorStop(0, t.curtainLeft);
+        cg.addColorStop(0.5, 'rgba(0,0,0,0.55)');
+        cg.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.save();
+        ctx.globalAlpha = 0.72 - i * 0.1;
+        ctx.fillStyle = cg;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(w, 0);
+        ctx.quadraticCurveTo(w * 0.62, H * 0.48, w * 0.92, H);
+        ctx.lineTo(0, H);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // Right curtain folds
+      for (let i = 0; i < 4; i++) {
+        const w = W * (0.14 - i * 0.024);
+        const cg = ctx.createLinearGradient(W, 0, W - w, 0);
+        cg.addColorStop(0, t.curtainRight);
+        cg.addColorStop(0.5, 'rgba(0,0,0,0.55)');
+        cg.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.save();
+        ctx.globalAlpha = 0.72 - i * 0.1;
+        ctx.fillStyle = cg;
+        ctx.beginPath();
+        ctx.moveTo(W, 0);
+        ctx.lineTo(W - w, 0);
+        ctx.quadraticCurveTo(W - w * 0.62, H * 0.48, W - w * 0.92, H);
+        ctx.lineTo(W, H);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    function drawFittedText(text, x, y, maxWidth, baseSize, minSize, fontFamily, weight, fill, shadowColor) {
+      let size = baseSize;
+      ctx.font = `${weight} ${size}px ${fontFamily}`;
+      while (size > minSize && ctx.measureText(text).width > maxWidth) {
+        size -= 2;
+        ctx.font = `${weight} ${size}px ${fontFamily}`;
+      }
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      if (shadowColor) {
+        ctx.shadowColor = shadowColor;
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 4;
+      }
+      ctx.fillStyle = fill;
+      ctx.fillText(text, x, y);
+      ctx.restore();
+      return size;
+    }
+
+    function wrapTextLines(text, maxWidth, font) {
+      ctx.font = font;
+      const words = text.trim().split(/\s+/);
+      const lines = [];
+      let line = '';
+      for (const word of words) {
+        const test = line ? `${line} ${word}` : word;
+        if (ctx.measureText(test).width > maxWidth && line) {
+          lines.push(line);
+          line = word;
+        } else {
+          line = test;
+        }
+      }
+      if (line) lines.push(line);
+      return lines.slice(0, 2);
+    }
+
+    function drawRibbon(cx, cy, w, h, text, t) {
+      ctx.save();
+      const tailW = 46;
+      const x = cx - w / 2;
+      const y = cy - h / 2;
+
+      // Ribbon back tails
+      ctx.fillStyle = t.ribbonB;
+      ctx.beginPath();
+      ctx.moveTo(x + 12, y + 10);
+      ctx.lineTo(x - tailW, y + 16);
+      ctx.lineTo(x - tailW + 18, y + h / 2 + 8);
+      ctx.lineTo(x - tailW, y + h + 12);
+      ctx.lineTo(x + 20, y + h + 6);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.moveTo(x + w - 12, y + 10);
+      ctx.lineTo(x + w + tailW, y + 16);
+      ctx.lineTo(x + w + tailW - 18, y + h / 2 + 8);
+      ctx.lineTo(x + w + tailW, y + h + 12);
+      ctx.lineTo(x + w - 20, y + h + 6);
+      ctx.closePath();
+      ctx.fill();
+
+      // Main ribbon body
+      const rg = ctx.createLinearGradient(x, y, x + w, y + h);
+      rg.addColorStop(0, t.ribbonB);
+      rg.addColorStop(0.5, t.ribbonA);
+      rg.addColorStop(1, t.ribbonB);
+      ctx.shadowColor = 'rgba(0,0,0,0.55)';
+      ctx.shadowBlur = 18;
+      ctx.shadowOffsetY = 6;
+      drawRoundedRectPath(x, y, w, h, 8);
+      ctx.fillStyle = rg;
+      ctx.fill();
+
+      ctx.shadowColor = 'transparent';
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = makeGoldGradient(x, y, x + w, y + h, t);
+      ctx.stroke();
+
+      drawFittedText(
+        text.toUpperCase(),
+        cx,
+        cy + 1,
+        w - 56,
+        28,
+        16,
+        "'Plus Jakarta Sans', sans-serif",
+        '800',
+        t.goldLight,
+        'rgba(0,0,0,0.5)',
+      );
+      ctx.restore();
+    }
+
+    async function renderPoster() {
+      const show = SHOWS[state.showKey];
+      const t = show.theme;
+      const isPortrait = state.ratio === 'portrait';
+      const W = isPortrait ? 1080 : 1200;
+      const H = isPortrait ? 1350 : 1200;
+
+      if (canvas.width !== W || canvas.height !== H) {
+        canvas.width = W;
+        canvas.height = H;
+      }
+
+      document.getElementById('posterDims').textContent = `${W} × ${H} px PNG · Ready to export`;
+
+      const selectedParticipant = state.participants.find(
+        (p) => String(p.id) === String(state.selectedParticipantId),
+      );
+      const photoUrl = state.customPhotoUrl || selectedParticipant?.image || null;
+
+      const [appIconImg, showLogoImg, contestantImg] = await Promise.all([
+        state.showAppIcon ? loadImage(APP_ICON_URL) : Promise.resolve(null),
+        state.showLogo ? loadImage(show.logo) : Promise.resolve(null),
+        loadImage(photoUrl),
+      ]);
+
+      // 1. Rich radial backdrop
+      const bg = ctx.createRadialGradient(W * 0.5, H * 0.42, W * 0.05, W * 0.5, H * 0.5, Math.max(W, H) * 0.72);
+      bg.addColorStop(0, t.bgCenter);
+      bg.addColorStop(0.55, t.bgMid);
+      bg.addColorStop(1, t.bgEdge);
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // 2. Dual atmospheric side spotlights
+      ctx.save();
+      const sLeft = ctx.createRadialGradient(W * 0.14, H * 0.06, 10, W * 0.25, H * 0.38, W * 0.56);
+      sLeft.addColorStop(0, t.spotlightLeft);
+      sLeft.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = sLeft;
+      ctx.fillRect(0, 0, W, H);
+
+      const sRight = ctx.createRadialGradient(W * 0.86, H * 0.06, 10, W * 0.75, H * 0.38, W * 0.56);
+      sRight.addColorStop(0, t.spotlightRight);
+      sRight.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = sRight;
+      ctx.fillRect(0, 0, W, H);
+      ctx.restore();
+
+      // 3. Stage velvet drapes
+      drawCurtains(W, H, t);
+
+      // 4. Overhead diagonal light beams
+      ctx.save();
+      ctx.globalCompositeOperation = 'screen';
+      const drawBeam = (topX, botX, spread, alpha) => {
+        const bgBeam = ctx.createLinearGradient(topX, 0, botX, H * 0.75);
+        bgBeam.addColorStop(0, `rgba(255, 226, 150, ${alpha})`);
+        bgBeam.addColorStop(1, 'rgba(255, 226, 150, 0)');
+        ctx.fillStyle = bgBeam;
+        ctx.beginPath();
+        ctx.moveTo(topX - 24, 0);
+        ctx.lineTo(topX + 24, 0);
+        ctx.lineTo(botX + spread, H * 0.78);
+        ctx.lineTo(botX - spread, H * 0.78);
+        ctx.closePath();
+        ctx.fill();
+      };
+      drawBeam(W * 0.22, W * 0.5, W * 0.22, 0.10);
+      drawBeam(W * 0.78, W * 0.5, W * 0.22, 0.10);
+      ctx.restore();
+
+      // 5. Golden confetti & bokeh dust
+      ctx.save();
+      for (const p of PARTICLES) {
+        const px = p.x * W;
+        const py = p.y * H;
+        ctx.globalAlpha = p.a;
+        ctx.fillStyle = t.particlePalette[p.colorIdx];
+        if (p.kind === 'diamond') {
+          ctx.save();
+          ctx.translate(px, py);
+          ctx.rotate(p.rot);
+          ctx.fillRect(-p.r, -p.r * 0.55, p.r * 2, p.r * 1.1);
+          ctx.restore();
+        } else {
+          ctx.beginPath();
+          ctx.arc(px, py, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      ctx.restore();
+
+      // 6. Ornate metallic gold double frame
+      const m = 30;
+      const goldBorder = makeGoldGradient(m, m, W - m, H - m, t);
+      ctx.save();
+      ctx.strokeStyle = goldBorder;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(m, m, W - m * 2, H - m * 2);
+      ctx.lineWidth = 1.5;
+      ctx.globalAlpha = 0.72;
+      ctx.strokeRect(m + 10, m + 10, W - (m + 10) * 2, H - (m + 10) * 2);
+      ctx.restore();
+
+      drawCornerOrnament(m + 16, m + 16, 1, 1, t.goldLight);
+      drawCornerOrnament(W - m - 16, m + 16, -1, 1, t.goldLight);
+      drawCornerOrnament(m + 16, H - m - 16, 1, -1, t.goldLight);
+      drawCornerOrnament(W - m - 16, H - m - 16, -1, -1, t.goldLight);
+
+      // Layout vertical positions
+      const centerX = W / 2;
+      const logoY = isPortrait ? 118 : 108;
+      const titleY = isPortrait ? 228 : 206;
+      const seasonTagY = isPortrait ? 268 : 242;
+      const portraitY = isPortrait ? 560 : 498;
+      const portraitR = isPortrait ? 215 : 196;
+      const ribbonY = portraitY + portraitR + (isPortrait ? 56 : 44);
+      const nameY = ribbonY + (isPortrait ? 92 : 84);
+      const plaqueY = nameY + (isPortrait ? 110 : 100);
+      const subtitleY = plaqueY + (isPortrait ? 98 : 88);
+      const footerY = H - 64;
+
+      // 7. Top-left App Icon in golden bezel frame
+      if (appIconImg) {
+        const iconSize = isPortrait ? 86 : 92;
+        const ix = m + 36;
+        const iy = m + 34;
+        ctx.save();
+        ctx.shadowColor = 'rgba(0,0,0,0.6)';
+        ctx.shadowBlur = 18;
+        drawRoundedRectPath(ix - 4, iy - 4, iconSize + 8, iconSize + 8, 18);
+        ctx.fillStyle = makeGoldGradient(ix, iy, ix + iconSize, iy + iconSize, t);
+        ctx.fill();
+        ctx.shadowColor = 'transparent';
+
+        drawRoundedRectPath(ix, iy, iconSize, iconSize, 14);
+        ctx.clip();
+        ctx.drawImage(appIconImg, ix, iy, iconSize, iconSize);
+        ctx.restore();
+      }
+
+      // 8. Official Show Logo at top center
+      if (showLogoImg) {
+        const maxLogoW = isPortrait ? 210 : 200;
+        const maxLogoH = isPortrait ? 116 : 108;
+        const scale = Math.min(maxLogoW / showLogoImg.width, maxLogoH / showLogoImg.height);
+        const lw = showLogoImg.width * scale;
+        const lh = showLogoImg.height * scale;
+
+        ctx.save();
+        ctx.shadowColor = t.accentGlow;
+        ctx.shadowBlur = 24;
+        drawRoundedRectPath(centerX - lw / 2 - 4, logoY - lh / 2 - 4, lw + 8, lh + 8, 14);
+        ctx.fillStyle = 'rgba(0,0,0,0.35)';
+        ctx.fill();
+        ctx.shadowColor = 'transparent';
+
+        ctx.save();
+        drawRoundedRectPath(centerX - lw / 2, logoY - lh / 2, lw, lh, 11);
+        ctx.clip();
+        ctx.drawImage(showLogoImg, centerX - lw / 2, logoY - lh / 2, lw, lh);
+        ctx.restore();
+
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = makeGoldGradient(centerX - lw / 2, logoY - lh / 2, centerX + lw / 2, logoY + lh / 2, t);
+        drawRoundedRectPath(centerX - lw / 2, logoY - lh / 2, lw, lh, 11);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // 9. Show Title & Season Tag
+      const titleGrad = makeGoldGradient(centerX - 360, titleY - 30, centerX + 360, titleY + 30, t);
+      drawFittedText(
+        (state.title || show.defaultTitle).toUpperCase(),
+        centerX,
+        titleY,
+        W - 180,
+        isPortrait ? 52 : 54,
+        30,
+        "'Cinzel', Georgia, serif",
+        '900',
+        titleGrad,
+        'rgba(0,0,0,0.75)',
+      );
+
+      ctx.save();
+      ctx.font = "600 17px 'Plus Jakarta Sans', sans-serif";
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = 'rgba(255, 240, 200, 0.8)';
+      ctx.fillText(show.seasonTag, centerX, seasonTagY);
+      ctx.restore();
+
+      // 10. Glowing radial halo behind contestant portrait
+      const halo = ctx.createRadialGradient(centerX, portraitY, portraitR * 0.45, centerX, portraitY, portraitR * 1.55);
+      halo.addColorStop(0, t.haloInner);
+      halo.addColorStop(0.55, t.haloMid);
+      halo.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR * 1.55, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Subtle geometric ring halo
+      ctx.save();
+      ctx.strokeStyle = makeGoldGradient(centerX - portraitR, portraitY, centerX + portraitR, portraitY, t);
+      ctx.globalAlpha = 0.55;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR + 22, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      // 11. Golden Laurel Wreaths framing portrait
+      if (state.showLaurels) {
+        drawLaurelWreath(centerX, portraitY, portraitR + 48, -1, t);
+        drawLaurelWreath(centerX, portraitY, portraitR + 48, 1, t);
+      }
+
+      // 12. Contestant portrait (center-top crop inside crisp golden circle)
+      ctx.save();
+      ctx.shadowColor = 'rgba(0,0,0,0.65)';
+      ctx.shadowBlur = 32;
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR, 0, Math.PI * 2);
+      ctx.fillStyle = '#121218';
+      ctx.fill();
+      ctx.shadowColor = 'transparent';
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR - 3, 0, Math.PI * 2);
+      ctx.clip();
+      if (contestantImg) {
+        const iw = contestantImg.width;
+        const ih = contestantImg.height;
+        const diameter = (portraitR - 3) * 2;
+        const scale = Math.max(diameter / iw, diameter / ih);
+        const sw = iw * scale;
+        const sh = ih * scale;
+        const dx = centerX - sw / 2;
+        const dy = portraitY - sh / 2 + (ih > iw ? sh * 0.04 : 0);
+        ctx.drawImage(contestantImg, dx, dy, sw, sh);
+      } else {
+        ctx.fillStyle = '#1f2330';
+        ctx.fillRect(centerX - portraitR, portraitY - portraitR, portraitR * 2, portraitR * 2);
+        ctx.fillStyle = t.goldMid;
+        ctx.font = "700 26px 'Plus Jakarta Sans', sans-serif";
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('Select Contestant', centerX, portraitY);
+      }
+      ctx.restore();
+
+      // Double gold portrait ring
+      ctx.lineWidth = 8;
+      ctx.strokeStyle = makeGoldGradient(
+        centerX - portraitR,
+        portraitY - portraitR,
+        centerX + portraitR,
+        portraitY + portraitR,
+        t,
+      );
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = t.goldLight;
+      ctx.beginPath();
+      ctx.arc(centerX, portraitY, portraitR + 8, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      // 13. Ornamental Kicker Ribbon
+      if (state.kicker.trim()) {
+        drawRibbon(centerX, ribbonY, isPortrait ? 430 : 440, 56, state.kicker.trim(), t);
+      }
+
+      // 14. Contestant Name in large embossed metallic gold serif
+      const displayName = (state.contestantName || selectedParticipant?.name || 'CONTESTANT').toUpperCase();
+      const nameGrad = makeGoldGradient(centerX - 380, nameY - 40, centerX + 380, nameY + 40, t);
+      drawFittedText(
+        displayName,
+        centerX,
+        nameY,
+        W - 150,
+        isPortrait ? 72 : 76,
+        34,
+        "'Cinzel', Georgia, serif",
+        '900',
+        nameGrad,
+        'rgba(0,0,0,0.85)',
+      );
+
+      // 15. Award Plaque
+      const awardText = (state.award || 'WINNER').toUpperCase();
+      const plaqueW = isPortrait ? 780 : 820;
+      const awardFont = "800 50px 'Cinzel', Georgia, serif";
+      const awardLines = wrapTextLines(awardText, plaqueW - 90, awardFont);
+      const plaqueH = awardLines.length > 1 ? 132 : 98;
+      const px = centerX - plaqueW / 2;
+      const py = plaqueY - plaqueH / 2;
+
+      ctx.save();
+      const pg = ctx.createLinearGradient(px, py, px + plaqueW, py + plaqueH);
+      pg.addColorStop(0, t.plaqueB);
+      pg.addColorStop(0.5, t.plaqueA);
+      pg.addColorStop(1, t.plaqueB);
+      ctx.shadowColor = t.accentGlow;
+      ctx.shadowBlur = 28;
+      drawRoundedRectPath(px, py, plaqueW, plaqueH, 18);
+      ctx.fillStyle = pg;
+      ctx.fill();
+      ctx.shadowColor = 'transparent';
+
+      ctx.lineWidth = 4;
+      ctx.strokeStyle = makeGoldGradient(px, py, px + plaqueW, py + plaqueH, t);
+      drawRoundedRectPath(px, py, plaqueW, plaqueH, 18);
+      ctx.stroke();
+
+      ctx.lineWidth = 1.5;
+      ctx.globalAlpha = 0.65;
+      drawRoundedRectPath(px + 8, py + 8, plaqueW - 16, plaqueH - 16, 12);
+      ctx.stroke();
+      ctx.restore();
+
+      if (awardLines.length === 1) {
+        drawFittedText(
+          awardLines[0],
+          centerX,
+          plaqueY + 2,
+          plaqueW - 84,
+          52,
+          26,
+          "'Cinzel', Georgia, serif",
+          '900',
+          '#ffffff',
+          'rgba(0,0,0,0.6)',
+        );
+      } else {
+        drawFittedText(
+          awardLines[0],
+          centerX,
+          plaqueY - 24,
+          plaqueW - 84,
+          42,
+          24,
+          "'Cinzel', Georgia, serif",
+          '900',
+          '#ffffff',
+          'rgba(0,0,0,0.6)',
+        );
+        drawFittedText(
+          awardLines[1],
+          centerX,
+          plaqueY + 24,
+          plaqueW - 84,
+          42,
+          24,
+          "'Cinzel', Georgia, serif",
+          '900',
+          t.goldLight,
+          'rgba(0,0,0,0.6)',
+        );
+      }
+
+      // 16. Secondary Subtitle / Note
+      if (state.subtitle.trim()) {
+        drawFittedText(
+          state.subtitle.trim(),
+          centerX,
+          subtitleY + (awardLines.length > 1 ? 16 : 0),
+          W - 180,
+          24,
+          15,
+          "'Plus Jakarta Sans', sans-serif",
+          '600',
+          'rgba(255, 240, 200, 0.9)',
+          'rgba(0,0,0,0.6)',
+        );
+      }
+
+      // 17. Footer Branding
+      if (state.footer.trim()) {
+        ctx.save();
+        ctx.strokeStyle = 'rgba(230, 184, 92, 0.35)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(centerX - 180, footerY - 22);
+        ctx.lineTo(centerX + 180, footerY - 22);
+        ctx.stroke();
+
+        ctx.font = "600 18px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = 'rgba(246, 224, 168, 0.78)';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(state.footer.trim(), centerX, footerY);
+        ctx.restore();
+      }
+    }
+
+    let renderTimer = null;
+    function scheduleRender() {
+      clearTimeout(renderTimer);
+      renderTimer = setTimeout(() => {
+        renderPoster();
+      }, 30);
+    }
+
+    function populateContestantDropdown() {
+      const select = document.getElementById('contestantSelect');
+      select.innerHTML = '';
+      if (state.participants.length === 0) {
+        const opt = document.createElement('option');
+        opt.value = '';
+        opt.textContent = 'No contestants available';
+        select.appendChild(opt);
+        return;
+      }
+
+      const finalists = state.participants.filter((p) => !p.eliminated_date);
+      const evicted = state.participants.filter((p) => Boolean(p.eliminated_date));
+
+      const addGroup = (label, list) => {
+        if (list.length === 0) return;
+        const group = document.createElement('optgroup');
+        group.label = label;
+        for (const p of list) {
+          const opt = document.createElement('option');
+          opt.value = String(p.id);
+          opt.textContent = p.name;
+          group.appendChild(opt);
+        }
+        select.appendChild(group);
+      };
+
+      addGroup('Finalists / Active', finalists);
+      addGroup('Evicted Contestants', evicted);
+
+      if (state.selectedParticipantId !== null) {
+        select.value = String(state.selectedParticipantId);
+      }
+    }
+
+    function renderContestantGrid() {
+      const grid = document.getElementById('contestantGrid');
+      const query = document.getElementById('contestantSearch').value.trim().toLowerCase();
+      const filtered = state.participants.filter((p) =>
+        p.name.toLowerCase().includes(query),
+      );
+
+      grid.innerHTML = '';
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.style.gridColumn = '1 / -1';
+        empty.style.fontSize = '12px';
+        empty.style.color = '#9ca3af';
+        empty.style.textAlign = 'center';
+        empty.style.padding = '16px 0';
+        empty.textContent = 'No matching contestants';
+        grid.appendChild(empty);
+        return;
+      }
+
+      for (const p of filtered) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'contestant-card' + (String(p.id) === String(state.selectedParticipantId) && !state.customPhotoUrl ? ' selected' : '');
+        btn.innerHTML = `
+          <img src="${p.image || ''}" alt="${p.name}" loading="lazy" />
+          <span class="contestant-name">${p.name}</span>
+          <span class="contestant-meta">${p.eliminated_date ? 'Evicted' : 'Finalist'}</span>
+        `;
+        btn.addEventListener('click', () => {
+          state.selectedParticipantId = p.id;
+          state.customPhotoUrl = null;
+          state.contestantName = p.name;
+          document.getElementById('contestantSelect').value = String(p.id);
+          renderContestantGrid();
+          scheduleRender();
+        });
+        grid.appendChild(btn);
+      }
+    }
+
+    async function loadShow(showKey) {
+      state.showKey = showKey;
+      const show = SHOWS[showKey];
+      state.title = show.defaultTitle;
+      document.getElementById('titleInput').value = show.defaultTitle;
+
+      document.querySelectorAll('.show-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.show === showKey);
+      });
+
+      const status = document.getElementById('statusMsg');
+      status.textContent = `Loading ${show.label}...`;
+
+      try {
+        const res = await fetch(`/api/biggboss/shows/${show.id}`);
+        const data = await res.json();
+        state.participants = data.participants || [];
+        state.customPhotoUrl = null;
+        if (state.participants.length > 0) {
+          // Default to an active finalist if present
+          const activeOne = state.participants.find((p) => !p.eliminated_date) || state.participants[0];
+          state.selectedParticipantId = activeOne.id;
+          state.contestantName = activeOne.name;
+        } else {
+          state.selectedParticipantId = null;
+          state.contestantName = '';
+        }
+        status.textContent = '';
+      } catch {
+        state.participants = [];
+        state.selectedParticipantId = null;
+        state.contestantName = '';
+        status.textContent = 'Could not load contestants';
+      }
+
+      populateContestantDropdown();
+      renderContestantGrid();
+      await renderPoster();
+    }
+
+    function downloadPoster() {
+      const status = document.getElementById('statusMsg');
+      try {
+        const showSlug = state.showKey;
+        const nameSlug = (state.contestantName || 'contestant')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '_')
+          .replace(/^_|_$/g, '');
+        const awardSlug = (state.award || 'award')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '_')
+          .replace(/^_|_$/g, '');
+
+        canvas.toBlob((blob) => {
+          if (!blob) {
+            status.textContent = 'Export failed';
+            return;
+          }
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `BiggBoss_${showSlug}_${nameSlug}_${awardSlug}.png`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          status.textContent = 'PNG downloaded';
+          setTimeout(() => {
+            if (status.textContent === 'PNG downloaded') status.textContent = '';
+          }, 2500);
+        }, 'image/png');
+      } catch {
+        status.textContent = 'Export failed';
+      }
+    }
+
+    // Event bindings
+    document.querySelectorAll('.show-btn').forEach((btn) => {
+      btn.addEventListener('click', () => loadShow(btn.dataset.show));
+    });
+
+    document.getElementById('contestantSearch').addEventListener('input', renderContestantGrid);
+
+    document.getElementById('customPhotoInput').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        if (typeof reader.result === 'string') {
+          state.customPhotoUrl = reader.result;
+          renderContestantGrid();
+          scheduleRender();
+        }
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('awardInput').addEventListener('input', (e) => {
+      state.award = e.target.value;
+      document.querySelectorAll('.preset-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.award.toUpperCase() === state.award.trim().toUpperCase());
+      });
+      scheduleRender();
+    });
+
+    document.querySelectorAll('.preset-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.award = btn.dataset.award;
+        document.getElementById('awardInput').value = btn.dataset.award;
+        document.querySelectorAll('.preset-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        scheduleRender();
+      });
+    });
+
+    document.getElementById('contestantSelect').addEventListener('change', (e) => {
+      const id = e.target.value;
+      const picked = state.participants.find((p) => String(p.id) === String(id));
+      if (!picked) return;
+      state.selectedParticipantId = picked.id;
+      state.customPhotoUrl = null;
+      state.contestantName = picked.name;
+      renderContestantGrid();
+      scheduleRender();
+    });
+
+    document.getElementById('titleInput').addEventListener('input', (e) => {
+      state.title = e.target.value;
+      scheduleRender();
+    });
+
+    document.getElementById('kickerInput').addEventListener('input', (e) => {
+      state.kicker = e.target.value;
+      scheduleRender();
+    });
+
+    document.getElementById('subtitleInput').addEventListener('input', (e) => {
+      state.subtitle = e.target.value;
+      scheduleRender();
+    });
+
+    document.getElementById('footerInput').addEventListener('input', (e) => {
+      state.footer = e.target.value;
+      scheduleRender();
+    });
+
+    document.querySelectorAll('[data-ratio]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.ratio = btn.dataset.ratio;
+        document.querySelectorAll('[data-ratio]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        scheduleRender();
+      });
+    });
+
+    document.getElementById('toggleAppIcon').addEventListener('change', (e) => {
+      state.showAppIcon = e.target.checked;
+      scheduleRender();
+    });
+
+    document.getElementById('toggleShowLogo').addEventListener('change', (e) => {
+      state.showLogo = e.target.checked;
+      scheduleRender();
+    });
+
+    document.getElementById('toggleLaurels').addEventListener('change', (e) => {
+      state.showLaurels = e.target.checked;
+      scheduleRender();
+    });
+
+    document.getElementById('downloadBtnTop').addEventListener('click', downloadPoster);
+    document.getElementById('downloadBtnBottom').addEventListener('click', downloadPoster);
+
+    // Boot
+    (async () => {
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch {}
+      }
+      await loadShow('tamil10');
+    })();
+  </script>
+
+
+</body></html>
