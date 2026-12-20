@@ -818,7 +818,7 @@
       contestantName: '',
       award: 'WINNER',
       subtitle: 'Grand Finale · 2026',
-      footer: 'Bigg Boss Tracker · Pi App Studio',
+      footer: 'DOWNLOAD THE BIGG BOSS APP ON PLAY STORE & APP STORE',
       showAppIcon: true,
       showLogo: true,
       showLaurels: true,
@@ -1230,24 +1230,7 @@
       const subtitleY = plaqueY + (isPortrait ? 98 : 88);
       const footerY = H - 64;
 
-      // 7. Top-left App Icon in golden bezel frame
-      if (appIconImg) {
-        const iconSize = isPortrait ? 86 : 92;
-        const ix = m + 36;
-        const iy = m + 34;
-        ctx.save();
-        ctx.shadowColor = 'rgba(0,0,0,0.6)';
-        ctx.shadowBlur = 18;
-        drawRoundedRectPath(ix - 4, iy - 4, iconSize + 8, iconSize + 8, 18);
-        ctx.fillStyle = makeGoldGradient(ix, iy, ix + iconSize, iy + iconSize, t);
-        ctx.fill();
-        ctx.shadowColor = 'transparent';
-
-        drawRoundedRectPath(ix, iy, iconSize, iconSize, 14);
-        ctx.clip();
-        ctx.drawImage(appIconImg, ix, iy, iconSize, iconSize);
-        ctx.restore();
-      }
+      // 7. Top-left App Icon (Disabled - Prominently featured in bottom branding)
 
       // 8. Official Show Logo at top center
       if (showLogoImg) {
@@ -1491,21 +1474,40 @@
         );
       }
 
-      // 17. Footer Branding
+      // 17. Footer Branding & App Icon
       if (state.footer.trim()) {
         ctx.save();
-        ctx.strokeStyle = 'rgba(230, 184, 92, 0.35)';
-        ctx.lineWidth = 1;
-        ctx.beginPath();
-        ctx.moveTo(centerX - 180, footerY - 22);
-        ctx.lineTo(centerX + 180, footerY - 22);
-        ctx.stroke();
 
-        ctx.font = "600 18px 'Plus Jakarta Sans', sans-serif";
-        ctx.fillStyle = 'rgba(246, 224, 168, 0.78)';
+        if (appIconImg) {
+          const fIconSize = isPortrait ? 108 : 98;
+          const fIconY = footerY - (isPortrait ? 116 : 104);
+          const fIconX = centerX - fIconSize / 2;
+          const fCenterY = fIconY + fIconSize / 2;
+
+          // Outer circular golden bevel border
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(centerX, fCenterY, fIconSize / 2 + 5, 0, Math.PI * 2);
+          ctx.fillStyle = makeGoldGradient(fIconX, fIconY, fIconX + fIconSize, fIconY + fIconSize, t);
+          ctx.fill();
+
+          // Circular clip & image draw
+          ctx.beginPath();
+          ctx.arc(centerX, fCenterY, fIconSize / 2, 0, Math.PI * 2);
+          ctx.fillStyle = '#080502';
+          ctx.fill();
+          ctx.clip();
+          ctx.drawImage(appIconImg, fIconX, fIconY, fIconSize, fIconSize);
+          ctx.restore();
+        }
+
+        ctx.font = "800 16px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = t.goldLight;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(state.footer.trim(), centerX, footerY);
+        ctx.shadowColor = 'rgba(0,0,0,0.9)';
+        ctx.shadowBlur = 6;
+        ctx.fillText(state.footer.trim(), centerX, footerY + (appIconImg ? 22 : 0));
         ctx.restore();
       }
     }
