@@ -9,10 +9,9 @@ Canvas & Composition
 - Deep burgundy velvet curtains flowing dramatically along both sides.
 - Elegant, symmetrical golden laurel wreaths framing the contestant's achievement.
 
-Top Header Bar & Branding Placement
+Top Header Bar & Title
 - **Top Left Badge:** Show logo (`images/shows/[show]/season[X]/logo.png`) enclosed in a glowing golden circular badge.
-- **Top Right Badge:** Official app icon (`images/apps/biggboss_android.png` or `images/apps/biggboss_appstore.png`) enclosed in a glowing golden circular badge.
-- **Top Center Header:** Positioned cleanly between the badges:
+- **Top Center Header:** Positioned cleanly in the top center:
   - Display the golden eye emblem featuring the season number [X].
   - Directly below the eye, display the show title: "BIGG BOSS [SHOW] [X]" in 3D metallic gold typography.
 
@@ -30,8 +29,10 @@ Achievement Section
 - Display the achievement in a prominent maroon plaque with glowing golden borders:
   "[WINNER / 1ST RUNNER-UP / 2ND RUNNER-UP / 3RD RUNNER-UP / 4TH RUNNER-UP / AWARD TITLE]"
 
-Footer
-- Small, elegant golden sub-text (e.g., "BIGG BOSS TAMIL • SEASON 10").
+Bottom App Promotion Footer
+- **App Icon Badge:** Position a larger, perfectly circular golden-framed App Icon (`images/apps/biggboss_android.png` or `reference/app-icon.png`) directly on top of the call-to-action text.
+- **Footer Text:** Directly below the circular app icon badge, display bold metallic gold call-to-action text:
+  "DOWNLOAD THE BIGG BOSS APP ON PLAY STORE & APP STORE"
 
 Visual Quality
 - Photorealistic contestant portrait.
