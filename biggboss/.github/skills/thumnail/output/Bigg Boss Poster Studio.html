@@ -1219,16 +1219,16 @@
 
       // Layout vertical positions
       const centerX = W / 2;
-      const logoY = isPortrait ? 118 : 108;
-      const titleY = isPortrait ? 228 : 206;
-      const seasonTagY = isPortrait ? 268 : 242;
-      const portraitY = isPortrait ? 560 : 498;
-      const portraitR = isPortrait ? 215 : 196;
-      const ribbonY = portraitY + portraitR + (isPortrait ? 56 : 44);
-      const nameY = ribbonY + (isPortrait ? 92 : 84);
-      const plaqueY = nameY + (isPortrait ? 110 : 100);
-      const subtitleY = plaqueY + (isPortrait ? 98 : 88);
-      const footerY = H - 64;
+      const logoY = isPortrait ? 114 : 104;
+      const titleY = isPortrait ? 220 : 198;
+      const seasonTagY = isPortrait ? 258 : 232;
+      const portraitY = isPortrait ? 545 : 485;
+      const portraitR = isPortrait ? 255 : 232;
+      const ribbonY = portraitY + portraitR + (isPortrait ? 44 : 34);
+      const nameY = ribbonY + (isPortrait ? 86 : 78);
+      const plaqueY = nameY + (isPortrait ? 98 : 90);
+      const subtitleY = plaqueY + (isPortrait ? 90 : 80);
+      const footerY = H - 110;
 
       // 7. Top-left App Icon (Disabled - Prominently featured in bottom branding)
 
@@ -1474,26 +1474,40 @@
         );
       }
 
-      // 17. Footer Branding & App Icon
+      // 17. Footer Branding & App Icon (App Icon on Left, 2-line text on Right)
       if (state.footer.trim()) {
         ctx.save();
 
+        const line1 = "DOWNLOAD BIGGBOSS";
+        const line2 = "PLAY STORE & APP STORE";
+
+        ctx.font = "900 20px 'Plus Jakarta Sans', sans-serif";
+        const w1 = ctx.measureText(line1).width;
+        ctx.font = "800 15px 'Plus Jakarta Sans', sans-serif";
+        const w2 = ctx.measureText(line2).width;
+        const maxTextW = Math.max(w1, w2);
+
+        const fIconSize = isPortrait ? 78 : 70;
+        const gap = 16;
+        const totalW = (appIconImg ? fIconSize + gap : 0) + maxTextW;
+        const startX = centerX - totalW / 2;
+
+        const fIconY = footerY - fIconSize / 2;
+        const fCenterY = footerY;
+
         if (appIconImg) {
-          const fIconSize = isPortrait ? 108 : 98;
-          const fIconY = footerY - (isPortrait ? 116 : 104);
-          const fIconX = centerX - fIconSize / 2;
-          const fCenterY = fIconY + fIconSize / 2;
+          const fIconX = startX;
 
           // Outer circular golden bevel border
           ctx.save();
           ctx.beginPath();
-          ctx.arc(centerX, fCenterY, fIconSize / 2 + 5, 0, Math.PI * 2);
+          ctx.arc(fIconX + fIconSize / 2, fCenterY, fIconSize / 2 + 4, 0, Math.PI * 2);
           ctx.fillStyle = makeGoldGradient(fIconX, fIconY, fIconX + fIconSize, fIconY + fIconSize, t);
           ctx.fill();
 
           // Circular clip & image draw
           ctx.beginPath();
-          ctx.arc(centerX, fCenterY, fIconSize / 2, 0, Math.PI * 2);
+          ctx.arc(fIconX + fIconSize / 2, fCenterY, fIconSize / 2, 0, Math.PI * 2);
           ctx.fillStyle = '#080502';
           ctx.fill();
           ctx.clip();
@@ -1501,13 +1515,23 @@
           ctx.restore();
         }
 
-        ctx.font = "800 16px 'Plus Jakarta Sans', sans-serif";
-        ctx.fillStyle = t.goldLight;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
+        const textX = startX + (appIconImg ? fIconSize + gap : 0);
+        ctx.textAlign = 'left';
         ctx.shadowColor = 'rgba(0,0,0,0.9)';
         ctx.shadowBlur = 6;
-        ctx.fillText(state.footer.trim(), centerX, footerY + (appIconImg ? 22 : 0));
+
+        // Line 1: DOWNLOAD BIGGBOSS
+        ctx.font = "900 20px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = t.goldLight;
+        ctx.textBaseline = 'bottom';
+        ctx.fillText(line1, textX, footerY - 2);
+
+        // Line 2: PLAY STORE & APP STORE
+        ctx.font = "800 15px 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = t.goldMid;
+        ctx.textBaseline = 'top';
+        ctx.fillText(line2, textX, footerY + 2);
+
         ctx.restore();
       }
     }
