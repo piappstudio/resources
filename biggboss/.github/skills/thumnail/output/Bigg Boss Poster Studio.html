@@ -495,7 +495,7 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <img src="./Bigg Boss Poster Studio_files/app-icon.png" alt="Bigg Boss App Icon">
+      <img src="../reference/app-icon.png" alt="Bigg Boss App Icon">
       <h1 class="brand-title">Poster Studio</h1>
     </div>
 
@@ -666,7 +666,7 @@
 
         <div class="field">
           <label for="footerInput">Footer Branding</label>
-          <input type="text" id="footerInput" value="Bigg Boss Tracker · Pi App Studio">
+          <input type="text" id="footerInput" value="DOWNLOAD THE BIGG BOSS APP ON PLAY STORE & APP STORE">
         </div>
       </div>
 
@@ -725,7 +725,7 @@
         label: 'Tamil 10',
         defaultTitle: 'BIGG BOSS TAMIL 10',
         seasonTag: 'SEASON 10 · GRAND FINALE',
-        logo: '/raw/biggboss/images/shows/tamil/season10/logo.png',
+        logo: '../../../../images/shows/tamil/season10/logo.png',
         theme: {
           bgCenter: '#3d0c16',
           bgMid: '#1c050a',
@@ -753,7 +753,7 @@
         label: 'Hindi 20',
         defaultTitle: 'BIGG BOSS HINDI 20',
         seasonTag: 'SEASON 20 · GRAND FINALE',
-        logo: '/raw/biggboss/images/shows/hindi/season20/logo.png',
+        logo: '../../../../images/shows/hindi/season20/logo.png',
         theme: {
           bgCenter: '#2f144f',
           bgMid: '#150927',
@@ -781,7 +781,7 @@
         label: 'Telugu 10',
         defaultTitle: 'BIGG BOSS TELUGU 10',
         seasonTag: 'SEASON 10 · GRAND FINALE',
-        logo: '/raw/biggboss/images/shows/telugu/season10/logo.png',
+        logo: '../../../../images/shows/telugu/season10/logo.png',
         theme: {
           bgCenter: '#1b1d34',
           bgMid: '#0c0f1d',
@@ -805,7 +805,7 @@
       },
     };
 
-    const APP_ICON_URL = '/raw/biggboss/.github/skills/thumnail/reference/app-icon.png';
+    const APP_ICON_URL = '../reference/app-icon.png';
 
     const state = {
       showKey: 'tamil10',
@@ -1125,7 +1125,7 @@
       const selectedParticipant = state.participants.find(
         (p) => String(p.id) === String(state.selectedParticipantId),
       );
-      const photoUrl = state.customPhotoUrl || selectedParticipant?.image || null;
+      const photoUrl = state.customPhotoUrl || getParticipantImgUrl(state.showKey, selectedParticipant);
 
       const [appIconImg, showLogoImg, contestantImg] = await Promise.all([
         state.showAppIcon ? loadImage(APP_ICON_URL) : Promise.resolve(null),
@@ -1553,6 +1553,19 @@
       }
     }
 
+    function getParticipantImgUrl(showKey, p) {
+      if (!p) return null;
+      if (p.image && !p.image.includes('/raw/biggboss/')) return p.image;
+      if (p.full_image && !p.full_image.includes('/raw/biggboss/')) return p.full_image;
+      const pathMap = {
+        tamil10: 'tamil/season10',
+        hindi20: 'hindi/season20',
+        telugu10: 'telugu/season10'
+      };
+      const pPath = pathMap[showKey] || 'tamil/season10';
+      return `../../../../images/shows/${pPath}/participants/${p.id}_pp.png`;
+    }
+
     function renderContestantGrid() {
       const grid = document.getElementById('contestantGrid');
       const query = document.getElementById('contestantSearch').value.trim().toLowerCase();
@@ -1577,8 +1590,9 @@
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'contestant-card' + (String(p.id) === String(state.selectedParticipantId) && !state.customPhotoUrl ? ' selected' : '');
+        const imgUrl = getParticipantImgUrl(state.showKey, p);
         btn.innerHTML = `
-          <img src="${p.image || ''}" alt="${p.name}" loading="lazy" />
+          <img src="${imgUrl}" alt="${p.name}" loading="lazy" />
           <span class="contestant-name">${p.name}</span>
           <span class="contestant-meta">${p.eliminated_date ? 'Evicted' : 'Finalist'}</span>
         `;
@@ -1608,12 +1622,25 @@
       status.textContent = `Loading ${show.label}...`;
 
       try {
-        const res = await fetch(`/api/biggboss/shows/${show.id}`);
-        const data = await res.json();
-        state.participants = data.participants || [];
+        let data = null;
+        try {
+          const res = await fetch(`/api/biggboss/shows/${show.id}`);
+          if (res.ok) data = await res.json();
+        } catch (e) {}
+
+        if (!data || !data.participants || data.participants.length === 0) {
+          const localPathMap = {
+            tamil10: '../../../../json/shows/tamil/season10/main.json',
+            hindi20: '../../../../json/shows/hindi/season20/main.json',
+            telugu10: '../../../../json/shows/telugu/season10/main.json'
+          };
+          const locRes = await fetch(localPathMap[showKey]);
+          if (locRes.ok) data = await locRes.json();
+        }
+
+        state.participants = data?.participants || [];
         state.customPhotoUrl = null;
         if (state.participants.length > 0) {
-          // Default to an active finalist if present
           const activeOne = state.participants.find((p) => !p.eliminated_date) || state.participants[0];
           state.selectedParticipantId = activeOne.id;
           state.contestantName = activeOne.name;
