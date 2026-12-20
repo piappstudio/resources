@@ -29,10 +29,11 @@ Achievement Section
 - Display the achievement in a prominent maroon plaque with glowing golden borders:
   "[WINNER / 1ST RUNNER-UP / 2ND RUNNER-UP / 3RD RUNNER-UP / 4TH RUNNER-UP / AWARD TITLE]"
 
-Bottom App Promotion Footer
-- **App Icon Badge:** Position a larger, perfectly circular golden-framed App Icon (`images/apps/biggboss_android.png` or `reference/app-icon.png`) directly on top of the call-to-action text.
-- **Footer Text:** Directly below the circular app icon badge, display bold metallic gold call-to-action text:
-  "DOWNLOAD THE BIGG BOSS APP ON PLAY STORE & APP STORE"
+Bottom App Promotion Footer Layout
+- **Left Side:** Circular golden-framed App Icon badge (`images/apps/biggboss_android.png` or `reference/app-icon.png`).
+- **Right Side (2-Line Text Block):**
+  - Line 1: `DOWNLOAD BIGGBOSS` (Bold metallic gold header text)
+  - Line 2: `PLAY STORE & APP STORE` (Supporting store call-to-action text)
 
 Visual Quality
 - Photorealistic contestant portrait.
