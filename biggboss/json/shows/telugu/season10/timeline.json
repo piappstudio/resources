@@ -1,6 +1,18 @@
 {
   "timelines": [
     {
+      "date": "2026-12-20",
+      "title": "Grand Finale: Rama Krishna Crowned Winner of Bigg Boss Telugu Season 10",
+      "message": "The grand finale of Bigg Boss Telugu Season 10 hosted by Nagarjuna concludes with wildcard entry Rama Krishna (RK) winning the winner trophy! Mukesh Gowda finishes as the 1st Runner-Up, Thrigun as the 2nd Runner-Up, Debjani Modak as the 3rd Runner-Up, and Naresh as the 4th Runner-Up. Aman Masood earlier exited the house with the ₹10 Lakh cash box.",
+      "tag": "Eviction / Finale"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Special Awards & Finalist Recognitions",
+      "message": "During the grand finale, special awards and recognitions are presented to housemates celebrating their journey, entertainment, and spirit throughout Bigg Boss Telugu Season 10.",
+      "tag": "Award"
+    },
+    {
       "date": "2026-12-18",
       "title": "Finale Week – Journey Videos & Voting Continues",
       "message": "Latest episode focuses on Mukesh Gowda and Debjani Modak’s journey videos. Bigg Boss heavily praises Mukesh for his strong gameplay, teamwork and sacrifices. Debjani gets emotional (Bigg Boss even speaks to her in Bengali and calls her ‘Kolkata Kali Mata’). Voting is open; unofficial trends show a close race mainly between Mukesh and Thrigun. Grand Finale is on Sunday, 20 December 2026 at 7:00 PM IST on Star Maa & JioHotstar. Winner prize is ₹40 lakh.",
@@ -623,6 +635,14 @@
     {
       "tag": "Task / Drama",
       "color": "#FF5722"
+    },
+    {
+      "tag": "Award",
+      "color": "#FFD700"
+    },
+    {
+      "tag": "Eviction / Finale",
+      "color": "#D32F2F"
     }
   ]
 }

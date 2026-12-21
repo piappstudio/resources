@@ -2,6 +2,12 @@
   "timelines": [
     {
       "date": "2026-12-20",
+      "title": "Grand Finale: TTF Vasan Crowned Winner of Bigg Boss Tamil Season 10",
+      "message": "Bigg Boss Tamil Season 10 concludes its grand finale hosted by Vijay Sethupathi and Ramya Krishnan. TTF Vasan lifts the winner trophy, with Jason Kaushi finishing as the Runner-Up. Dhanyaa Pallath secures 2nd Runner-Up, LakshmiPriya takes 3rd Runner-Up, and Vinodh Babu finishes as 4th Runner-Up. Earlier in finale week, Prithivi walked out with the ₹11.5L Money Box.",
+      "tag": "Eviction / Finale"
+    },
+    {
+      "date": "2026-12-20",
       "title": "Vinoth Receives the Heart of the House Award",
       "message": "Vinoth Babu is honored with the 'Heart of the House Award' for his care, emotional warmth, and being the emotional anchor for everyone throughout Bigg Boss Tamil Season 10.",
       "tag": "Award"
@@ -251,6 +257,60 @@
       "title": "Adavadi Ansar and Jason Kaushi Selected as Worst Performers",
       "message": "Housemates vote for the Worst Performers of Week 11. Adavadi Ansar and Jason Kaushi tie for the top spot with 5 votes each: Ansar receives votes from Mukesh, Dhanya, Lakshmi Priya, TTF Vasan, and Shathiga; Jason receives votes from Dhanya, Muniyammal, Lakshmi Priya, TTF Vasan, and Vinoth Babu. Other votes: TTF Vasan (4), Mukesh (3), Dhanya (2), and Prithvi (1). Ansar and Jason are sent to Jail.",
       "tag": "Task"
+    }
+  ],
+  "colors": [
+    {
+      "tag": "Twist / Eviction",
+      "color": "#E91E63"
+    },
+    {
+      "tag": "Walkout / Twist",
+      "color": "#4CAF50"
+    },
+    {
+      "tag": "Drama / Task",
+      "color": "#2196F3"
+    },
+    {
+      "tag": "Finale Build-up",
+      "color": "#FFB300"
+    },
+    {
+      "tag": "Eviction / Finale",
+      "color": "#D32F2F"
+    },
+    {
+      "tag": "Reunion",
+      "color": "#8E24AA"
+    },
+    {
+      "tag": "Task",
+      "color": "#2196F3"
+    },
+    {
+      "tag": "Eviction",
+      "color": "#F44336"
+    },
+    {
+      "tag": "Captain",
+      "color": "#FF9800"
+    },
+    {
+      "tag": "Conflict",
+      "color": "#FF5722"
+    },
+    {
+      "tag": "Grand Finale",
+      "color": "#D32F2F"
+    },
+    {
+      "tag": "Host",
+      "color": "#673AB7"
+    },
+    {
+      "tag": "Award",
+      "color": "#FFD700"
     }
   ]
 }

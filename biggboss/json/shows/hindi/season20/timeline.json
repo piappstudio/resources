@@ -1,6 +1,18 @@
 {
   "timelines": [
     {
+      "date": "2026-12-20",
+      "title": "Grand Finale: Yung DSA Crowned Winner of Bigg Boss Hindi Season 20",
+      "message": "Bigg Boss Hindi Season 20 Grand Finale hosted by Salman Khan concludes with Yung DSA lifting the winner trophy! Qazi Touqeer finishes as the 1st Runner-Up, Scout OP as the 2nd Runner-Up, Kushal 'Gullu' Tanwar as the 3rd Runner-Up, and Arishfa Khan as the 4th Runner-Up.",
+      "tag": "Eviction / Finale"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Special Awards & Finalist Recognitions",
+      "message": "During the grand finale, special awards and recognitions are presented to housemates celebrating their journey, entertainment, and spirit throughout Bigg Boss Hindi Season 20.",
+      "tag": "Award"
+    },
+    {
       "date": "2026-12-11",
       "title": "Qazi Touqeer Wins Ticket to Finale Pass",
       "message": "In the Ticket to Finale final rounds, Qazi Touqeer receives 4 votes in the 'Most Deserving Contestant' round for a direct entry into the final. Yung DSA defeats Amrapali in Round 1. In the high-stakes final round between Qazi and Yung DSA, Sanchalak Kanika Mann declares Qazi Touqeer the winner of the Ticket to Finale pass, making him the first confirmed finalist of the season.",
@@ -871,6 +883,10 @@
     {
       "tag": "Finale Build-up",
       "color": "#FFB300"
+    },
+    {
+      "tag": "Award",
+      "color": "#FFD700"
     }
   ]
 }
