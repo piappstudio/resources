@@ -7,7 +7,7 @@
         "online_base_url": "https://qabiggboss.piappstudio.com/api/v1/"
     },
     "feature": {
-      "firebase_auth": false
+      "firebase_auth": true
     },
     "force_update": {
         "enabled": true,
