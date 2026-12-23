@@ -6,6 +6,9 @@
         "show_base_url": "https://raw.githubusercontent.com/piappstudio/resources/main/biggboss/",
         "online_base_url": "https://qabiggboss.piappstudio.com/api/v1/"
     },
+    "feature": {
+      "firebase_auth": false
+    },
     "force_update": {
         "enabled": true,
         "min_app_version": 1.0
